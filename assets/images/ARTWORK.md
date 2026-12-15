@@ -1,6 +1,6 @@
 # Botanical artwork
 
-Interactive illustrations use editable SVG artwork with accessible controls. The IFS overview and all eleven chapters use photographic botanical cutouts within their interactive SVGs; the homepage places its cutouts in native image buttons. The Atlas retains its original six-petal geometry. Page backgrounds remain a solid calming cream color, with no background images.
+Interactive illustrations use editable SVG artwork with accessible controls. The IFS overview and all eleven chapters use photographic botanical cutouts within their interactive SVGs; the homepage and phone-sized IFS overview place their cutouts in native image buttons. The Atlas retains its original six-petal geometry. Page backgrounds remain a solid calming cream color, with no background images.
 
 
 ## IFS overview photographic botanicals
@@ -12,6 +12,7 @@ The IFS overview uses three original AI-generated photographic botanical cutouts
 - `ifs-bud-realistic.webp`: a sheltered blush rosebud for exiles, the IFS term for parts carrying painful experiences.
 - Created with the built-in image generation tool, then resized and encoded as local WebP assets with alpha preserved. No generated image is used as a page background.
 - The overview starts with no selection: all three specimens are very pale, with gently pulsing markers. Selecting a specimen restores only that specimen to full color. Labels and controls remain readable. Reduced motion keeps markers static, and the no-JavaScript fallback shows all specimens in full color with their explanations.
+- The phone composition reuses these same cutouts without generating new artwork. Its filled 48-pixel markers do not shrink with the artwork, and the selected explanation appears directly below the specimens. Desktop keeps the original SVG arrangement.
 - The thorn stem uses a transparent hit shape derived from its alpha channel. Its invisible rectangular padding cannot intercept clicks intended for the rose.
 
 ### Generation prompts

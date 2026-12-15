@@ -101,6 +101,16 @@ The IFS overview's copy-first layout also passes 24 initial/selected states acro
 - All 133 independent checks pass across eleven layouts. Main content fits within 720 pixels on desktop, retaining the 195 × 260 portrait, 14-pixel biography and 44-pixel links. Mobile keeps its existing layout and readable type, with no horizontal overflow.
 - File and HTTP arrivals start at the top from both the homepage link and the old profile fragment, including no-JavaScript and reduced-motion cases. Five HTTP accessibility audits report no axe violations, browser errors or failed requests.
 
+## Mobile IFS exploration and chapters
+
+- Replaced the previous inline and floating Contents controls with one sticky Chapters strip across all twelve IFS pages. It opens a grouped bottom sheet with the current chapter highlighted, 44-pixel links, safe-area padding and an accessible close button. The earlier mobile drawer results describe the superseded layout.
+- The phone overview uses native image buttons with fixed 48-pixel markers and attached labels. Artwork starts pale and unselected. A selection colors the whole specimen and opens a larger explanation directly below it. The initial instructional panel and duplicate controls are removed on phones; the explanation holds its height between choices. Supporting reading remains open.
+- Fifty-four independent mobile activations pass across 320, 375, 390, 430 and 600-pixel widths and reduced motion. Marker hits, touch, Enter/Space, whole-form selection, stable response height, no horizontal overflow and readable no-JavaScript content pass. Twelve desktop state screenshots remain pixel-identical to the pre-change baseline, with no geometry changes.
+- Compact chapter spacing accounts for the new navigation strip at short viewport heights without shrinking body text, artwork or 44-pixel choice buttons.
+- All 102 chapter states at 320 × 568 and 375 × 667 keep their artwork, feedback, controls and complete interaction section within the viewport. Twenty-eight sheet configurations and twenty-four actual chapter navigations pass, including tablet, landscape and the desktop breakpoint.
+- Fourteen local HTTP accessibility audits report no axe violations, JavaScript errors or failed asset requests. Keyboard focus containment, Escape, backdrop dismissal, focus restoration, current-chapter visibility and sticky-strip access pass. Automated Chromium checks do not replace testing on a physical iPhone; the available WebKit runner could not start because required host libraries are missing.
+- Ninety focused navigation checks pass, including Back/Forward, reloading an open sheet, preserving the outgoing sheet during chapter navigation, Back-to-top, modified clicks and focus restoration across the desktop breakpoint. File URLs, no-JavaScript and reduced-motion cases pass. JavaScript syntax and whitespace checks pass, all 1,100 local references resolve and no em dashes occur in project text.
+
 ## Limits and launch checks
 
 Automated accessibility checks do not establish complete WCAG conformance. Manual screen-reader and broader browser/device review remain necessary. Screenshots and interaction checks used Linux Chromium and Windows Chrome; Safari and Firefox were not separately certified.

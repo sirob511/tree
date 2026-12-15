@@ -99,6 +99,13 @@ html:not(.js) .chapter-experience .chapter-reader{display:block}
 .chapter-experience[data-concept=eight-cs] .choice-list{grid-template-columns:minmax(0,50fr) minmax(0,62fr) minmax(0,66fr) minmax(0,82fr);gap:3px}
 .chapter-experience[data-concept=eight-cs] .choice-button{font-size:10.5px;padding-inline:1px}
 }
+@media(max-width:600px) and (max-height:600px){
+.ifs-chapter .ifs-content .page-intro{padding-block:4px}
+.ifs-chapter .ifs-content .page-intro h1{font-size:28px}
+.ifs-chapter .ifs-content .page-intro .lead{margin-top:5px}
+.ifs-content .chapter-experience,.ifs-content .chapter-experience[data-concept=eight-cs]{gap:4px;padding-bottom:2px}
+.chapter-experience .chapter-reader .choice-list{margin-top:4px;padding-top:4px}
+}
 @media(prefers-reduced-motion:reduce){
 .chapter-realistic .specimen-image{transition:none;translate:none!important}
 .chapter-realistic .hotspot-halo{animation:none!important;transform:scale(1.22);opacity:.3}
