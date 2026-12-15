@@ -1,0 +1,67 @@
+# Rose Tree Psychology
+
+A static, interactive botanical publication about Internal Family Systems, emotions and the nervous system. Learning starts through interaction. Explanations are visible as you scroll below the experiences, without disclosure clicks. References are consolidated under Further reading.
+
+## Open locally
+
+Double-click `index.html`. No installation, build process, server or internet connection is required. All internal links explicitly reference `index.html`; assets and navigation use relative paths. External reading links naturally require internet access.
+
+The project uses plain HTML, CSS and classic JavaScript. There are no frameworks, runtime packages, APIs, forms, analytics, cookies, accounts or persistent browser storage.
+
+## Explore
+
+- `inner-garden/index.html`: interactive botanical IFS guide and an original creative adaptation of parts mapping. Try a fictional example or add up to eight plants. Name, recolor, drag, reposition with arrows or sliders, remove, reset and export a self-contained SVG image. The garden does not interpret positions or claim clinical validation.
+- `emotions/index.html`: six botanical families and 24 nuanced feelings, with search, alphabetical controls, fictional examples and possible sensations.
+- `nervous-system/index.html`: five fictional circumstances with a changing illustration and explanations. Established physiology and Polyvagal Theory are distinguished.
+- `ifs/index.html`: an interactive, plain-language visual guide to the IFS model, with eleven concept experiences and everyday examples. The guide uses actual IFS terms, including Exiles, with ordinary-language explanations. Every chapter shares a grouped contents navigator with a highlighted current page, a desktop rail and a mobile drawer.
+- `ifs/eight-cs/index.html`: eight selectable rose petals with keyboard and text alternatives.
+- `ifs/blending/index.html`: a gently autoplaying four-phase demonstration with a central pause control, nearby copy, phase guides and a larger manual slider. Manual interaction pauses playback. Reduced motion starts paused, and hidden or offscreen playback waits until visible again.
+- `everyday-life/index.html`: eight situations with competing perspectives and optional further reflection.
+- `resources/index.html`: the dedicated Further reading page.
+
+## Files and content updates
+
+Each page contains its important educational content in its initial HTML. Edit that page directly. There is no build pipeline. Shared styling lives in `assets/css/styles.css`, with flagship layouts in `assets/css/experiences.css`. The IFS contents navigator uses `assets/css/concepts-nav.css` and `assets/js/concepts-nav.js`. The overview’s copy-first interaction and homepage-inspired editorial sections use `assets/css/ifs-overview.css`. All eleven chapters extend that visual language through `assets/css/ifs-chapters.css`, with the blending demonstration also using `assets/css/blending.css`. Shared site behaviors live in `assets/js/main.js`; experience scripts are separate classic scripts.
+
+The IFS overview and eleven chapters use original explanations cross-checked against the IFS Institute’s model outline and glossary, with Wikipedia as a secondary structural reference. Self is distinct from parts; managers and firefighters are protective roles; exiles carry painful experiences. Keep those relationships clear when editing. “Vulnerable parts” can explain exiles, but is not a separate category or replacement chapter name. References remain on `resources/index.html#ifs`, not in the interactive hero. This content check does not replace qualified clinical review.
+
+Header and footer markup is repeated in the static HTML so navigation works without JavaScript. When changing shared navigation, update every page. Update the page title, description, canonical, Open Graph metadata, structured data and `sitemap.xml` when adding or renaming pages. Keep relative paths and explicit `index.html` navigation. Do not introduce em dashes in copy.
+
+Each page opts into native transitions in an early inline style, sets the cream canvas and marks JavaScript availability before loading shared styles. A render-blocking `expect` link waits for `#main` to be parsed. Keep these head entries in new pages. Mobile menus stay open until an outgoing document replaces them, while same-page selections avoid unnecessary reloads. Navigation remains native and works without JavaScript.
+
+`assets/css/page-transitions.css` provides 420 ms native cross-document crossfades. The outgoing page, desktop header and contents rail stay visible beneath their incoming snapshots rather than disappearing immediately. A stable scrollbar gutter prevents horizontal shifts. An early `pagereveal` listener prevents duplicate entrance animations and releases the fallback if a native transition is rejected. Critical page scripts use `defer blocking="render"` so transitions capture initialized controls. Unsupported browsers retain ordinary navigation and a light entrance effect. `assets/css/motion.css` and `assets/js/motion.js` add restrained hover feedback and one-time supporting-content scroll reveals without hiding content. Reduced motion disables these effects; keyboard focus, printing and page changes settle scroll animations immediately.
+
+Botanical SVGs are original artwork. Cormorant Garamond and DM Sans include their original WOFF2 files and SIL Open Font License texts in `assets/fonts`. The shared render-blocking `assets/css/fonts.css` embeds those same three WOFF2 files as data URLs, avoiding separate font requests and the failed CORS preloads observed with Windows UNC file URLs. Its short font decode happens before text is displayed. When replacing a font, update its source file and matching embedded data together. Do not reintroduce font preload links for local files. The social sharing image is `assets/images/social.png` with editable source artwork at `assets/images/social.svg`.
+
+Interactive artwork uses whole-form emphasis, smooth state changes and gentle discovery rings. The IFS overview and selectable chapters start with pale, unselected photographic specimens. Selecting a specimen restores its full color and settles its marker, while the other markers continue gently pulsing. Explanations appear above the secondary choice buttons in a stable-height panel. The Eight Cs uses eight photographic petals; blending uses a moving photographic leaf and petal and retains its autoplay and pause behavior. Native buttons, SVG keyboard controls, reduced motion and readable no-JavaScript alternatives are preserved. The homepage and Inner Garden contain inline copies of the tree definitions so individual botanical forms can respond. Keep those definitions synchronized with `assets/images/signature-rose.svg` when editing the artwork.
+
+The pages use a solid calming cream background, with no background images. IFS interactive SVGs place transparent photographic rose, bud, thorn, leaf and petal cutouts behind accessible controls. Other botanical SVGs retain soft material shading, folded-leaf lighting and subtle shadows. Artwork provenance and generation prompts are in `assets/images/ARTWORK.md`.
+
+## Public practitioner profile
+
+`assets/js/profile.js` is the single configuration source. The current profile names **Olga Rozenbaum, LPC**, an integrative psychotherapist with published IFS Level I training. The brief original biography is based on her [Progressive Psychological Healthcare profile](https://www.propsychhealth.com/about-our-team/olga-rozenbaum-ma/), checked December 15, 2026. At the user's request, the homepage and compact About page use her [published portrait](https://www.propsychhealth.com/wp-content/uploads/2022/10/olga-edited.jpg), optimized locally as `assets/images/olga-rozenbaum.webp`. The real portrait is not AI-generated. No personal email address, booking integration, professional Person or practice structured data is published.
+
+The configuration uses `demo: false` and `verified: true`. In this renderer, `verified` means the displayed biographical facts were checked against the linked public source. It does not mean independent license verification, endorsement, website ownership or completed clinical review. The renderer requires name, title, credentials and biography; if both flags are false, the configured profile stays hidden. Generic demo support remains available but is inactive. Keep the static fallback copy on About and Contact synchronized with profile changes. Any future portrait needs permission, a local path beginning with `assets/images/` and an accurate description. Add author or reviewer metadata only after the actual role and completed review have been confirmed.
+
+## Privacy
+
+The personal garden exists only in page memory. Reloading or leaving discards it. Reset clears the current arrangement. SVG export is generated locally and includes the user’s labels, safely serialized as text. No reflection or arrangement is transmitted. The privacy page distinguishes this behavior from ordinary hosting request logs and external websites.
+
+## Static Vercel hosting
+
+Import this directory as an **Other** framework project. Leave Install and Build commands empty, and use the repository root as the output directory. `vercel.json` explicitly disables build and install commands. No npm command is needed.
+
+Directory index pages provide clean canonical URLs such as `/ifs/self/`. Explicit redirects send `/ifs/self/index.html` to `/ifs/self/` online; direct file navigation continues to work offline. The configuration preserves trailing slashes, so relative links and assets resolve consistently. The supplied domain is `https://rosetreepsychology.com/`; update all canonical URLs, social metadata, structured data, sitemap and robots if the deployment domain changes.
+
+`.vercelignore` excludes the original brief, local configuration directories and development documentation from upload. The project has not been deployed by this work. Confirm the Vercel team, project and domain before deployment. Test redirects and clean URLs on an actual preview before production, because local static checks cannot certify Vercel’s live behavior.
+
+## Launch requirements
+
+- Qualified professional review of the complete IFS, emotion and nervous system content is still required. No review is claimed.
+- Confirm practitioner permissions, intended site affiliation and current professional details before launch. The public-profile mention alone establishes none of these.
+- Verify hosting privacy and contact arrangements against actual configuration.
+- Run accessibility checks and human keyboard, screen reader and touch review on the final hosted version.
+- Verify live redirects, canonical URLs, sharing previews and source links.
+- Measure Lighthouse on the hosted site. A score of 95 or higher is a target, not a guaranteed result.
+
+See `QA.md` for the checks actually performed and their limits.

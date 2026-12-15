@@ -1,0 +1,8 @@
+.git
+.agents
+.aws
+.codex
+*.pdf
+README.md
+QA.md
+scripts

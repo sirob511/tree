@@ -1,0 +1,39 @@
+html{background:var(--paper,#faf8f3);scrollbar-gutter:stable}
+
+@media screen and (prefers-reduced-motion:no-preference){
+  ::view-transition{pointer-events:none}
+  ::view-transition-group(root){animation:none}
+  ::view-transition-image-pair(root){isolation:isolate}
+  ::view-transition-old(root){animation:none;opacity:1;mix-blend-mode:normal}
+  ::view-transition-new(root){animation:page-crossfade .42s cubic-bezier(.22,.61,.36,1) both;mix-blend-mode:normal}
+
+  ::view-transition-group(site-header),
+  ::view-transition-group(concept-navigation){animation:none}
+  ::view-transition-old(site-header),
+  ::view-transition-old(concept-navigation){animation:none;opacity:1;mix-blend-mode:normal}
+  ::view-transition-new(site-header),
+  ::view-transition-new(concept-navigation){animation:page-crossfade .42s cubic-bezier(.22,.61,.36,1) both;mix-blend-mode:normal}
+  ::view-transition-old(site-header):only-child,
+  ::view-transition-old(concept-navigation):only-child{animation:page-departure .42s cubic-bezier(.22,.61,.36,1) both}
+
+  .js:not(.page-transition):not(.page-settled) :is(.hero,.page-intro,.concept-experience,.garden-explorer,.emotion-layout,.nervous-explorer,.interactive-overview .interaction,.story-page .reading-layout){animation:page-arrival .5s cubic-bezier(.22,.61,.36,1) both}
+}
+
+@media screen and (min-width:851px) and (prefers-reduced-motion:no-preference){
+  .site-header{view-transition-name:site-header;background:var(--paper)}
+}
+
+@media screen and (min-width:1180px) and (prefers-reduced-motion:no-preference){
+  .concept-navigation{view-transition-name:concept-navigation;background:var(--paper)}
+}
+
+@media(prefers-reduced-motion:reduce){
+  @view-transition{navigation:none}
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*){animation:none!important}
+}
+
+@keyframes page-crossfade{from{opacity:0}to{opacity:1}}
+@keyframes page-departure{from{opacity:1}to{opacity:0}}
+@keyframes page-arrival{from{opacity:.84;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}

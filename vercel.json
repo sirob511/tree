@@ -1,0 +1,139 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "",
+  "installCommand": "",
+  "outputDirectory": ".",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/about/index.html",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/contact/index.html",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/emotions/index.html",
+      "destination": "/emotions/",
+      "permanent": true
+    },
+    {
+      "source": "/everyday-life/index.html",
+      "destination": "/everyday-life/",
+      "permanent": true
+    },
+    {
+      "source": "/explore/index.html",
+      "destination": "/explore/",
+      "permanent": true
+    },
+    {
+      "source": "/ifs/blending/index.html",
+      "destination": "/ifs/blending/",
+      "permanent": true
+    },
+    {
+      "source": "/ifs/burdens/index.html",
+      "destination": "/ifs/burdens/",
+      "permanent": true
+    },
+    {
+      "source": "/ifs/eight-cs/index.html",
+      "destination": "/ifs/eight-cs/",
+      "permanent": true
+    },
+    {
+      "source": "/ifs/exiles/index.html",
+      "destination": "/ifs/exiles/",
+      "permanent": true
+    },
+    {
+      "source": "/ifs/firefighters/index.html",
+      "destination": "/ifs/firefighters/",
+      "permanent": true
+    },
+    {
+      "source": "/ifs/index.html",
+      "destination": "/ifs/",
+      "permanent": true
+    },
+    {
+      "source": "/ifs/managers/index.html",
+      "destination": "/ifs/managers/",
+      "permanent": true
+    },
+    {
+      "source": "/ifs/parts/index.html",
+      "destination": "/ifs/parts/",
+      "permanent": true
+    },
+    {
+      "source": "/ifs/polarization/index.html",
+      "destination": "/ifs/polarization/",
+      "permanent": true
+    },
+    {
+      "source": "/ifs/protectors/index.html",
+      "destination": "/ifs/protectors/",
+      "permanent": true
+    },
+    {
+      "source": "/ifs/self/index.html",
+      "destination": "/ifs/self/",
+      "permanent": true
+    },
+    {
+      "source": "/ifs/self-leadership/index.html",
+      "destination": "/ifs/self-leadership/",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/inner-garden/index.html",
+      "destination": "/inner-garden/",
+      "permanent": true
+    },
+    {
+      "source": "/nervous-system/index.html",
+      "destination": "/nervous-system/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy/index.html",
+      "destination": "/privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/resources/index.html",
+      "destination": "/resources/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
+    }
+  ]
+}

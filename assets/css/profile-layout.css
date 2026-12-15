@@ -1,0 +1,61 @@
+.about-page .page-intro{max-width:760px;margin-inline:auto;text-align:center;padding-block:25px 30px}
+.about-page .page-intro h1{font-size:40px;letter-spacing:-.8px;line-height:1.12}
+.about-page .page-intro .eyebrow{font-size:9px;letter-spacing:2px;margin-bottom:12px}
+.about-page .page-intro .lead{max-width:600px;margin:14px auto 0;font-size:15px;line-height:1.75}
+.practitioner-profile{display:grid;grid-template-columns:195px minmax(0,1fr);column-gap:42px;row-gap:18px;align-items:center;max-width:850px;margin:14px auto 0;padding-block:28px;border-top:1px solid var(--line)}
+.practitioner-portrait{object-fit:cover;border-radius:3px;box-shadow:0 8px 24px #34483d0d}
+.practitioner-profile>.practitioner-portrait{width:195px;height:260px}
+.profile-heading .eyebrow{font-size:9px;letter-spacing:1.8px;margin-bottom:10px}
+.profile-heading h2{font-size:33px;letter-spacing:-.5px}
+.profile-heading [data-profile-field=title]{font-size:14px;margin-top:8px}
+.profile-heading [data-profile-field=credentials]{font-size:12px;color:var(--muted);margin-top:3px}
+.profile-biography{font-size:14px;line-height:1.8;margin-top:16px;max-width:540px}
+.profile-link{font-size:12px;margin-top:11px;min-height:44px;display:inline-flex;align-items:center}
+.profile-context{grid-column:1/-1;max-width:780px;font-size:11px;line-height:1.75;color:var(--muted)}
+.about-context{max-width:850px;margin-inline:auto;padding:10px 0 32px}
+.about-context>p{font-size:13px;line-height:1.8;max-width:700px}
+.about-context .related-links{margin:12px 0 0;gap:12px 24px}
+.about-context .related-links a{display:inline-flex;align-items:center;min-height:44px;font-size:12px}
+.practitioner-teaser.about-strip{grid-template-columns:112px minmax(0,1fr) auto;gap:28px;padding-block:32px;margin-bottom:22px}
+.practitioner-teaser.about-strip>.practitioner-portrait{width:112px;height:149px;object-fit:cover}
+.practitioner-teaser .eyebrow{font-size:9px;letter-spacing:1.8px;margin-bottom:9px}
+.practitioner-teaser h3{font-size:29px}
+.practitioner-teaser [data-profile-field=title]{font-size:14px;margin-top:7px}
+.practitioner-teaser [data-profile-field=credentials]{font-size:12px;margin-top:2px;color:var(--muted)}
+.practitioner-teaser>.text-link{min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:850px){
+.practitioner-profile{column-gap:28px;grid-template-columns:165px minmax(0,1fr)}
+.practitioner-profile>.practitioner-portrait{width:165px;height:220px}
+.practitioner-teaser.about-strip{gap:22px}
+}
+@media(max-width:600px){
+.about-page .page-intro{padding-block:21px 23px}
+.about-page .page-intro h1{font-size:32px;letter-spacing:-.5px}
+.about-page .page-intro .eyebrow{font-size:8px;margin-bottom:10px}
+.about-page .page-intro .lead{font-size:13px;line-height:1.7;margin-top:12px}
+.practitioner-profile{grid-template-columns:106px minmax(0,1fr);column-gap:18px;row-gap:14px;margin-top:5px;padding-block:22px}
+.practitioner-profile>.practitioner-portrait{width:106px;height:141px}
+.profile-copy{display:contents}
+.profile-heading .eyebrow{font-size:8px;letter-spacing:1.3px;margin-bottom:8px}
+.profile-heading h2{font-size:27px;line-height:1.08}
+.profile-heading [data-profile-field=title]{font-size:12px;line-height:1.6;margin-top:8px}
+.profile-heading [data-profile-field=credentials]{font-size:11px;line-height:1.6;margin-top:4px}
+.profile-biography{grid-column:1/-1;font-size:13px;line-height:1.75;margin-top:0}
+.profile-link{grid-column:1/-1;justify-self:start;font-size:12px;margin-top:-6px}
+.profile-context{font-size:10px;line-height:1.7}
+.about-context{padding-block:0 20px}
+.about-context>p{font-size:12px}
+.practitioner-teaser.about-strip{grid-template-columns:98px minmax(0,1fr);column-gap:21px;row-gap:0;padding-block:25px;margin-bottom:12px}
+.practitioner-teaser.about-strip>.practitioner-portrait{grid-row:1/3;width:98px;height:131px}
+.practitioner-teaser h3{font-size:26px;line-height:1.1}
+.practitioner-teaser .eyebrow{font-size:8px;margin-bottom:8px}
+.practitioner-teaser [data-profile-field=title]{font-size:12px;line-height:1.65}
+.practitioner-teaser [data-profile-field=credentials]{font-size:11px}
+.practitioner-teaser>.text-link{grid-column:2;justify-self:start;font-size:12px;padding-block:6px}
+}
+@media(max-width:600px) and (max-height:740px){
+.about-page .page-intro{padding-block:18px}
+.about-page .page-intro h1{font-size:30px}
+.about-page .page-intro .lead{margin-top:10px}
+.practitioner-profile{padding-block:18px;row-gap:11px}
+}
