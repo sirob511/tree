@@ -65,6 +65,28 @@ The IFS overview's copy-first layout also passes 24 initial/selected states acro
 - Navigation regression checks pass: 59 file/HTTP menu cases, 144 contents links, twelve mobile drawers and 109 transition checks. Native navigation through Home, the overview and all eleven chapters reports no failed assets or script errors.
 - JavaScript syntax checks pass. All 912 local page and asset references resolve, and no em dashes occur in project text.
 
+## Manual blending stages
+
+- Replaced the former autoplay, play/pause button and slider with previous and next arrows plus a stage counter. Earlier playback checks in this record describe the superseded version. Artwork, matching explanations, stage guides and gentle manual transitions remain.
+- All 36 stage/layout combinations at nine desktop, tablet and mobile sizes fit vertically without horizontal page overflow. The smallest viewport is 320 × 568. Mobile separation is reduced so the final-stage specimens remain on screen without clipping.
+- An independent 20-state check waits for transitions to finish and confirms native Enter/Space activation, disabled endpoints, matching counters and explanations, live announcements, 44-pixel controls and no automatic advancement. Reduced motion and the readable no-JavaScript fallback pass.
+- Eight HTTP accessibility audits cover all four stages on desktop and mobile, with no WCAG A/AA violations, script errors or failed requests. Reduced motion is enabled for these audits to inspect settled styles rather than transient entrance frames.
+- JavaScript syntax and application whitespace checks pass. No em dashes were added.
+
+## Distinct Self illustration
+
+- Self now uses three realistic fern fronds fanned from a shared base instead of repeating the overview's rose, bud and thorn arrangement. The original three response explanations are unchanged. The new transparent asset is local, and the overview HTML and stylesheet remain unchanged.
+- Sixty independent activations across desktop, 390-pixel mobile, 320-pixel mobile and reduced motion pass: marker clicks, artwork silhouette clicks, native buttons and SVG Enter/Space. Only the chosen frond reaches full color, with no initial selection and gentle unselected hotspot pulses.
+- All tested states fit within the viewport. No-JavaScript mode keeps all explanations readable and all fronds visible. No asset failures or script errors occur. Desktop and mobile screenshots were reviewed.
+
+## IFS-first homepage
+
+- Replaced the tall tree hero with a broader photographic rose, leaf and petal study, closer to the copy. The Explore IFS link remains prominent without requiring a preview selection. Other explorations are presented as secondary routes below. The IFS overview and Self page are unchanged by this refresh.
+- A hierarchy refinement reduces the desktop page title from 56 to 32 pixels and enlarges changing explanations from 14 to 22 pixels. Mobile explanation text is 17 or 18 pixels. The latest composition centers the artwork and removes the introductory instructions and duplicate controls row. Native image buttons carry filled 58-pixel desktop and 46-pixel mobile markers with attached labels and gentle discovery rings. The response area is collapsed initially, then expands after selection and retains its height between choices.
+- Two hundred and ninety-five independent checks pass across twenty initial/selected states at five desktop/mobile sizes, including 320 × 568. The primary link, active explanation and native image controls remain above the fold without horizontal overflow. The artwork is centered, the initial response height is zero, and all marker centers hit the intended button. After the first reveal, the explanation and link retain their positions between choices.
+- Initial artwork is pale and unselected. Whole-specimen highlighting, actual marker and image clicks, native Enter/Space, guide navigation, browser Back and the mobile menu pass. Three no-JavaScript cases remain readable with full-color artwork; reduced motion disables animation.
+- Three HTTP accessibility audits report no axe violations, script errors or failed requests. Desktop and mobile screenshots were reviewed. Existing shared styles and interaction scripts remain unchanged.
+
 ## Windows Chrome navigation follow-up
 
 - Reproduced the reported flashing in Windows Chrome 159.0.8154.59 using the actual `file://wsl.localhost/Ubuntu/home/boris/tree/` path and an isolated browser profile. Cross-origin font preloads failed, fonts changed after snapshots, and the browser intermittently rejected the late transition opt-in.

@@ -1,6 +1,6 @@
 # Botanical artwork
 
-Interactive illustrations use editable SVG artwork with separate accessible controls. The IFS overview and all eleven chapters use photographic botanical cutouts within their interactive SVGs. The Atlas retains its original six-petal geometry. Page backgrounds remain a solid calming cream color, with no background images.
+Interactive illustrations use editable SVG artwork with accessible controls. The IFS overview and all eleven chapters use photographic botanical cutouts within their interactive SVGs; the homepage places its cutouts in native image buttons. The Atlas retains its original six-petal geometry. Page backgrounds remain a solid calming cream color, with no background images.
 
 
 ## IFS overview photographic botanicals
@@ -47,6 +47,24 @@ Use case: photorealistic-natural. Create one isolated real rose leaf as a premiu
 #### Petal
 
 Use case: photorealistic-natural. Asset type: a single isolated real rose petal cutout for a premium interactive botanical educational website. Photograph one dusty antique blush pink rose petal, upright vertical orientation, its broad rounded gently scalloped top edge at the top and its narrow natural attachment point at bottom center. The overall shape is fanlike and roughly symmetrical, a little longer than wide, widest across the upper half, with a soft convex rounded outer outline and no deep notch. Show the inner face from almost directly above, gently cupped concave surface, softly curling outer edges, authentic very fine velvety petal texture and delicate veins. Subtle organic irregularities make it look like a real garden rose petal, not a plastic render. Muted natural rose pink, warm cream-pink highlights and deeper blush shading within the curved folds, refined soft diffuse daylight from upper left. Dimensional natural volume without harsh contrast. Whole petal centered and fully visible with comfortable padding, isolated as one object. Genuinely transparent background with crisp natural alpha edges. No stem, no leaf, no flower, no extra petals, no floor, no external cast shadow or shadow blob, no water drops, no glow, no lettering or labels, no border. High-end photographic macro botanical specimen, not illustration, not vector, not engraving, not painting. The asset will be repeated in a radial flower interface, so keep the petal upright and its base centered at the bottom.
+
+## Self page fern specimen
+
+The Self chapter uses a single photographic fern frond repeated as three separately selectable forms. This gives the first chapter its own visual identity while preserving the overview's pale initial state, whole-specimen color selection and accessible controls. The fern is an educational visual metaphor, not a clinical illustration or a representation of Self as a part.
+
+- Asset: `ifs-fern-realistic.webp`, 307 by 850 pixels with alpha transparency.
+- Created with the built-in image generation tool. The original PNG remains in the tool's default generated-images location.
+- Trimmed transparent margins, resized to 850 pixels high and encoded as WebP at quality 88 with alpha preserved. Inspected against a cream background to check the fine leaflet edges and the absence of a background or external shadow.
+
+### Generation prompt
+
+Use case: photorealistic-natural. Asset type: transparent botanical specimen for a premium interactive psychology website. Photograph exactly one graceful real fern frond, upright with its slender pointed tip at the top and a modest narrow bare petiole ending at the bottom center. A long narrow feather-shaped silhouette about 2.5 times taller than wide. Balanced pairs of fine small leaflets taper naturally toward the tip; authentic softly serrated leaflet edges, delicate visible veins and gently folded three-dimensional surfaces. The frond has a very subtle organic curve but remains nearly vertical for use in a fan of separate selectable specimens. Natural muted sage and olive green with quiet warm green highlights, never neon. Premium close-up botanical photography from directly above with a slight three-quarter sense of depth, soft diffuse daylight from the upper left, calm realistic shading contained within the frond. Entire frond and stem fully visible, centered with comfortable transparent padding, no cropping. Genuinely transparent background and clean alpha edges, including between the leaflets. No dirt, pot, container, roots, ground plane, cast shadow outside the plant, shadow blob, other plants, flower, water drops, labels, text, border or glow. Not a drawing, engraving, painting, vector, flat icon or plastic CGI render. Only this one isolated fern frond.
+
+## Homepage IFS preview
+
+The homepage reuses the existing photographic rose, leaf and petal assets in a broad editorial composition, rather than the former tall vector tree. The rose previews Self, paired leaves preview parts and a loose petal previews connection. These are original visual metaphors, not a diagnostic or anatomical diagram. No new image generation was needed for this layout.
+
+All specimens begin pale and unselected. Whole-form color, gentle discovery rings, keyboard controls and readable no-JavaScript explanations follow the IFS guide's interaction style. The composition is centered beneath a compact heading. Filled plus markers and attached labels provide the visual invitation without instructional copy or a separate controls row. Large explanations expand beneath the artwork after selection. The Explore IFS link remains visible without requiring a selection first.
 
 ## Archived engraving exploration
 
