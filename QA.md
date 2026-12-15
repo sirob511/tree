@@ -95,6 +95,12 @@ The IFS overview's copy-first layout also passes 24 initial/selected states acro
 - A separate HTTP check delays the font stylesheet by 1.2 seconds. The incoming navigation remains at the same horizontal position through font readiness, rather than swapping font metrics after the transition.
 - Reran 109 file/HTTP transition checks, 59 menu checks and all 44 page accessibility audits without failures. Embedded font bytes match the three original WOFF2 files exactly.
 
+## About page arrival and desktop fit
+
+- The homepage's About Olga link opens the About page without a fragment. The former profile target is removed, so older bookmarked profile fragments no longer jump past the introduction. Native navigation and the accessible skip link remain intact, without JavaScript scroll overrides.
+- All 133 independent checks pass across eleven layouts. Main content fits within 720 pixels on desktop, retaining the 195 × 260 portrait, 14-pixel biography and 44-pixel links. Mobile keeps its existing layout and readable type, with no horizontal overflow.
+- File and HTTP arrivals start at the top from both the homepage link and the old profile fragment, including no-JavaScript and reduced-motion cases. Five HTTP accessibility audits report no axe violations, browser errors or failed requests.
+
 ## Limits and launch checks
 
 Automated accessibility checks do not establish complete WCAG conformance. Manual screen-reader and broader browser/device review remain necessary. Screenshots and interaction checks used Linux Chromium and Windows Chrome; Safari and Firefox were not separately certified.

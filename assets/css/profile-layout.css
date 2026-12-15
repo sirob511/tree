@@ -23,6 +23,19 @@
 .practitioner-teaser [data-profile-field=title]{font-size:14px;margin-top:7px}
 .practitioner-teaser [data-profile-field=credentials]{font-size:12px;margin-top:2px;color:var(--muted)}
 .practitioner-teaser>.text-link{min-height:44px;display:inline-flex;align-items:center}
+@media(min-width:851px){
+.about-page .page-intro{padding-block:16px 18px;max-width:850px}
+.about-page .page-intro>.eyebrow{display:none}
+.about-page .page-intro h1{font-size:34px;line-height:1.12}
+.about-page .page-intro h1 br{display:none}
+.about-page .page-intro .lead{margin-top:10px}
+.about-page .practitioner-profile{margin-top:8px;padding-block:18px;row-gap:12px}
+.about-page .profile-biography{margin-top:12px}
+.about-page .profile-link{margin-top:4px}
+.about-page .about-context{padding:0 0 16px}
+.about-page .about-context>p{max-width:none}
+.about-page .about-context .related-links{margin-top:6px}
+}
 @media(max-width:850px){
 .practitioner-profile{column-gap:28px;grid-template-columns:165px minmax(0,1fr)}
 .practitioner-profile>.practitioner-portrait{width:165px;height:220px}
