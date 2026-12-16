@@ -115,6 +115,71 @@
       "source": "/resources/index.html",
       "destination": "/resources/",
       "permanent": true
+    },
+    {
+      "source": "/ru/index.html",
+      "destination": "/ru/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/ifs/blending/index.html",
+      "destination": "/ru/ifs/blending/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/ifs/burdens/index.html",
+      "destination": "/ru/ifs/burdens/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/ifs/eight-cs/index.html",
+      "destination": "/ru/ifs/eight-cs/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/ifs/exiles/index.html",
+      "destination": "/ru/ifs/exiles/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/ifs/firefighters/index.html",
+      "destination": "/ru/ifs/firefighters/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/ifs/index.html",
+      "destination": "/ru/ifs/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/ifs/managers/index.html",
+      "destination": "/ru/ifs/managers/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/ifs/parts/index.html",
+      "destination": "/ru/ifs/parts/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/ifs/polarization/index.html",
+      "destination": "/ru/ifs/polarization/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/ifs/protectors/index.html",
+      "destination": "/ru/ifs/protectors/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/ifs/self/index.html",
+      "destination": "/ru/ifs/self/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/ifs/self-leadership/index.html",
+      "destination": "/ru/ifs/self-leadership/",
+      "permanent": true
     }
   ],
   "headers": [

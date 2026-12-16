@@ -1,25 +1,186 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://rosetreepsychology.com/about/</loc></url>
-  <url><loc>https://rosetreepsychology.com/contact/</loc></url>
-  <url><loc>https://rosetreepsychology.com/emotions/</loc></url>
-  <url><loc>https://rosetreepsychology.com/everyday-life/</loc></url>
-  <url><loc>https://rosetreepsychology.com/explore/</loc></url>
-  <url><loc>https://rosetreepsychology.com/ifs/blending/</loc></url>
-  <url><loc>https://rosetreepsychology.com/ifs/burdens/</loc></url>
-  <url><loc>https://rosetreepsychology.com/ifs/eight-cs/</loc></url>
-  <url><loc>https://rosetreepsychology.com/ifs/exiles/</loc></url>
-  <url><loc>https://rosetreepsychology.com/ifs/firefighters/</loc></url>
-  <url><loc>https://rosetreepsychology.com/ifs/</loc></url>
-  <url><loc>https://rosetreepsychology.com/ifs/managers/</loc></url>
-  <url><loc>https://rosetreepsychology.com/ifs/parts/</loc></url>
-  <url><loc>https://rosetreepsychology.com/ifs/polarization/</loc></url>
-  <url><loc>https://rosetreepsychology.com/ifs/protectors/</loc></url>
-  <url><loc>https://rosetreepsychology.com/ifs/self/</loc></url>
-  <url><loc>https://rosetreepsychology.com/ifs/self-leadership/</loc></url>
-  <url><loc>https://rosetreepsychology.com/</loc></url>
-  <url><loc>https://rosetreepsychology.com/inner-garden/</loc></url>
-  <url><loc>https://rosetreepsychology.com/nervous-system/</loc></url>
-  <url><loc>https://rosetreepsychology.com/privacy/</loc></url>
-  <url><loc>https://rosetreepsychology.com/resources/</loc></url>
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://rosetreepsychology.com/about/</loc>
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/contact/</loc>
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/emotions/</loc>
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/everyday-life/</loc>
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/explore/</loc>
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ifs/blending/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/blending/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/blending/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/blending/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ifs/burdens/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/burdens/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/burdens/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/burdens/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ifs/eight-cs/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/eight-cs/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/eight-cs/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/eight-cs/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ifs/exiles/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/exiles/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/exiles/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/exiles/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ifs/firefighters/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/firefighters/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/firefighters/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/firefighters/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ifs/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ifs/managers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/managers/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/managers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/managers/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ifs/parts/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/parts/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/parts/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/parts/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ifs/polarization/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/polarization/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/polarization/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/polarization/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ifs/protectors/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/protectors/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/protectors/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/protectors/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ifs/self/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/self/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/self/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/self/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ifs/self-leadership/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/self-leadership/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/self-leadership/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/self-leadership/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/inner-garden/</loc>
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/nervous-system/</loc>
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/privacy/</loc>
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/resources/</loc>
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ru/ifs/blending/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/blending/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/blending/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/blending/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ru/ifs/burdens/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/burdens/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/burdens/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/burdens/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ru/ifs/eight-cs/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/eight-cs/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/eight-cs/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/eight-cs/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ru/ifs/exiles/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/exiles/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/exiles/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/exiles/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ru/ifs/firefighters/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/firefighters/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/firefighters/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/firefighters/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ru/ifs/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ru/ifs/managers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/managers/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/managers/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/managers/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ru/ifs/parts/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/parts/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/parts/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/parts/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ru/ifs/polarization/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/polarization/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/polarization/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/polarization/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ru/ifs/protectors/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/protectors/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/protectors/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/protectors/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ru/ifs/self/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/self/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/self/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/self/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ru/ifs/self-leadership/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/ifs/self-leadership/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/ifs/self-leadership/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/ifs/self-leadership/" />
+  </url>
+  <url>
+    <loc>https://rosetreepsychology.com/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rosetreepsychology.com/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://rosetreepsychology.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rosetreepsychology.com/" />
+  </url>
 </urlset>

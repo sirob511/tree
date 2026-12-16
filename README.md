@@ -8,6 +8,20 @@ Double-click `index.html`. No installation, build process, server or internet co
 
 The project uses plain HTML, CSS and classic JavaScript. There are no frameworks, runtime packages, APIs, forms, analytics, cookies, accounts or persistent browser storage.
 
+## English and Russian
+
+Russian is available at `ru/index.html` and for the overview and all eleven IFS chapters under `ru/ifs/`. The EN / RU toggle opens the equivalent page in the other language using ordinary links, including when JavaScript is disabled or the site is opened from disk. Navigation within the Russian IFS guide stays in Russian. Other sections remain in English; Russian links to them carry a small EN marker.
+
+The English documents retain their existing content, metadata and interactions. The thirteen translated entry points add only the language toggle and its separate `assets/css/language-switch.css`. This control sits in the header's existing space. All original images, stylesheets and scripts remain unchanged. Russian pages reuse the same artwork, structure and interaction controls, with localized text and shorter labels where necessary. The Eight Cs explanations retain the full quality names; compact controls have descriptive accessible names and tooltips.
+
+Terminology follows the requested [Russian Wikipedia article](https://ru.wikipedia.org/wiki/Терапия_внутренних_семейных_систем), especially «части» and «Селф». The page text is a plain-language translation of this site's educational explanations. IFS remains the shared abbreviation, with ВСС introduced in the Russian definition. No professional translation or clinical review is claimed.
+
+`assets/js/ru/` contains the four scripts that produce localized text: profile fields, general interface messages, chapter labels and blending announcements. Their behavior matches the English scripts. When changing an interaction in the future, keep both copies synchronized without translating internal IDs, data values or selectors. Text already in the HTML should be edited directly in the appropriate language document.
+
+`assets/css/ru-fonts.css` embeds three local Cyrillic WOFF2 subsets. Cormorant Garamond supplies matching serif glyphs; Manrope supplies Cyrillic glyphs for the Latin-only DM Sans family. The subsets are restricted by Unicode range and loaded only by Russian pages. Their source files and SIL Open Font License notices live in `assets/fonts`; the existing English font files are untouched. Fonts were obtained from Google Fonts, with Manrope's license from the Google Fonts repository.
+
+Russian pages have their own canonical URLs, titles, descriptions, social metadata and JSON-LD. The existing social preview artwork is shared. `sitemap.xml` includes all 35 pages, with reciprocal `en`, `ru` and `x-default` alternates for each of the thirteen pairs. These sitemap annotations follow [Google's localized-page guidance](https://developers.google.com/search/docs/specialty/international/localized-versions) and allow the English metadata to remain unchanged. `vercel.json` adds matching redirects for Russian `index.html` URLs. The site does not store a language preference or redirect visitors automatically.
+
 ## Explore
 
 - `index.html`: an IFS-first introduction with a prominent Explore IFS link and an optional photographic preview of Self, parts and connection. A broad rose, leaf and petal composition replaces the tall tree. The other explorations follow below as secondary routes.
@@ -46,7 +60,7 @@ Botanical SVGs are original artwork. Cormorant Garamond and DM Sans include thei
 
 ## Search, answer engines and link previews
 
-All 22 pages include unique titles and descriptions, canonical URLs, complete Open Graph and Twitter large-image tags, image dimensions and accessible image descriptions in their initial HTML. The shared image uses an absolute HTTPS URL. Robots metadata permits indexing, following links, full text snippets and large image previews. `robots.txt` and `sitemap.xml` cover all canonical pages; they already matched the site and did not require changes.
+All 35 English and Russian pages include unique titles and descriptions, canonical URLs, complete Open Graph and Twitter large-image tags, image dimensions and accessible image descriptions in their initial HTML. The shared image uses an absolute HTTPS URL. Robots metadata permits indexing, following links, full text snippets and large image previews. `robots.txt` permits the pages and `sitemap.xml` lists every canonical page, including the Russian translations and their language alternates.
 
 JSON-LD connects the site, each page, the shared image and visible breadcrumb hierarchy through stable IDs. About, Contact and collection pages have corresponding page types. Educational chapter articles retain their own Article entities linked to their WebPages. No professional author, reviewer, affiliation, review date or clinical service is inferred from the practitioner profile.
 
