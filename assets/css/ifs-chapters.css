@@ -13,12 +13,9 @@
 .chapter-reader .response-panel p{font-size:18px;line-height:1.75;color:var(--ink)}
 .chapter-reader .response-panel p+p{margin-top:12px}
 .chapter-reader .response-panel .chapter-meaning{font-family:var(--serif);font-size:28px;line-height:1.3}
-.ifs-chapter .response-panel .chapter-scenario{margin-bottom:18px}
-.ifs-chapter .response-panel .chapter-example-label{display:block;margin-bottom:5px;font-family:var(--sans);font-size:10px;font-weight:500;line-height:1.5;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted)}
-.ifs-chapter .response-panel .chapter-scenario p{font-family:var(--sans);font-size:14px;line-height:1.65;color:var(--muted);margin:0}
-.ifs-chapter .response-panel .chapter-example-quote{font-style:italic;color:#435f46}
-.ifs-chapter .response-panel .chapter-example{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
-.ifs-chapter .response-panel .chapter-example p{font-size:16px;line-height:1.75;margin:0}
+.ifs-chapter .response-panel .chapter-scenario,.ifs-chapter .response-panel .chapter-example{margin-bottom:12px}
+.ifs-chapter .response-panel .chapter-example-label{display:block;margin-bottom:6px;font-family:var(--sans);font-size:13px;font-weight:600;line-height:1.5;color:var(--muted)}
+.ifs-chapter .response-panel .chapter-scenario p,.ifs-chapter .response-panel .chapter-example p{margin:0}
 .chapter-realistic [role=button]{outline:none;filter:none;opacity:1;stroke:none;cursor:pointer}
 .chapter-realistic [role=button]:is(:hover,:focus-visible){outline:none;filter:none;opacity:1;stroke:none}
 .chapter-realistic .specimen-image{opacity:.12;filter:saturate(.1);transform-box:fill-box;transform-origin:center;transition:opacity .45s ease,filter .45s ease,translate .45s cubic-bezier(.22,.61,.36,1);pointer-events:none}
@@ -72,11 +69,8 @@ html:not(.js) .chapter-realistic .specimen-image{opacity:1;filter:none;translate
 .chapter-reader .response-panel h2{font-size:25px;margin-bottom:9px}
 .chapter-reader .response-panel p{font-size:14px;line-height:1.6}
 .chapter-reader .response-panel .chapter-meaning{font-size:23px}
-.ifs-chapter .response-panel .chapter-scenario{margin-bottom:14px}
-.ifs-chapter .response-panel .chapter-example-label{font-size:9px;letter-spacing:1.2px;margin-bottom:4px}
-.ifs-chapter .response-panel .chapter-scenario p{font-size:13px;line-height:1.6}
-.ifs-chapter .response-panel .chapter-example{margin-top:14px;padding-top:12px}
-.ifs-chapter .response-panel .chapter-example p{font-size:14px;line-height:1.6}
+.ifs-chapter .response-panel .chapter-scenario,.ifs-chapter .response-panel .chapter-example{margin-bottom:10px}
+.ifs-chapter .response-panel .chapter-example-label{font-size:12px;margin-bottom:5px}
 .ifs-chapter .concept-background{padding-block:32px}
 .ifs-chapter .concept-background>h2{font-size:29px;margin-bottom:22px}
 .ifs-chapter .concept-background>.prose{display:block}

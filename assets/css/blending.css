@@ -16,9 +16,8 @@
 .blend-ready .blend-panels .response-panel{grid-area:1/1}
 .blend-ready .blend-panels .response-panel[hidden]{display:block!important;visibility:hidden;pointer-events:none}
 .blend-ready .blend-panels .response-panel.is-current{animation:blend-copy-in .65s ease-out}
-.concept-page .blending-experience .response-panel h3{font-size:28px;line-height:1.2;margin-bottom:16px}
+.concept-page .blending-experience .response-panel h3{font-size:28px;font-weight:600;line-height:1.2;margin-bottom:16px;color:#435f46}
 .concept-page .blending-experience .response-panel p{font-size:17px;line-height:1.75}
-.concept-page .blending-experience .response-panel .blend-meaning{font-family:var(--serif);font-size:27px;line-height:1.35;color:var(--ink)}
 .concept-page .blending-experience .response-panel p+p{margin-top:14px}
 .blend-stage-navigation{display:flex;align-items:center;justify-content:center;gap:22px;padding-top:16px;border-top:1px solid var(--line)}
 .blend-stage-arrow{display:grid;place-items:center;min-width:48px;min-height:44px;border:1px solid #b5bda8;border-radius:50%;background:var(--paper);color:var(--ink);font-size:18px;letter-spacing:-2px;transition:background .25s,border-color .25s,transform .25s}
@@ -34,7 +33,6 @@ html:not(.js) .blend-panels .response-panel{margin-bottom:28px}
 .blending-experience .blend-leaf.rose{height:94%;width:58%;transform:translate(calc(-40% + var(--separation,0)*.2px),-50%) rotate(25deg)}
 .concept-page .blending-experience .response-panel h3{font-size:23px;margin-bottom:9px}
 .concept-page .blending-experience .response-panel p{font-size:14px;line-height:1.55}
-.concept-page .blending-experience .response-panel .blend-meaning{font-size:22px;line-height:1.25}
 .concept-page .blending-experience .response-panel p+p{margin-top:9px}
 .concept-page .blending-experience .response-panel{margin-bottom:14px}
 .blend-stage-navigation{padding-top:10px}
@@ -43,7 +41,6 @@ html:not(.js) .blend-panels .response-panel{margin-bottom:28px}
 .concept-page .blending-experience .blend-art{height:clamp(108px,calc(100svh - 455px),190px)}
 .concept-page .blending-experience .response-panel h3{font-size:22px;margin-bottom:6px}
 .concept-page .blending-experience .response-panel p{font-size:13px;line-height:1.5}
-.concept-page .blending-experience .response-panel .blend-meaning{font-size:20px;line-height:1.2}
 .concept-page .blending-experience .response-panel p+p{margin-top:7px}
 .concept-page .blending-experience .response-panel{margin-bottom:10px}
 .concept-page [data-blending].blending-experience{gap:6px;margin-bottom:16px}

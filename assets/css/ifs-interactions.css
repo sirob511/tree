@@ -1,4 +1,4 @@
-.interactive-overview .overview-reader .response-panel .overview-meaning,.ifs-chapter .chapter-reader .response-panel h2{border-inline-start:2px solid #a8b99c;padding-inline-start:14px;color:#435f46}
+.interactive-overview .overview-reader .response-panel .overview-meaning,.ifs-chapter .chapter-reader .response-panel h2{font-weight:600;color:#435f46}
 .ifs-content .concept-explore{margin-top:18px}
 .ifs-content .concept-explore-link{display:inline-flex;align-items:center;min-height:44px;max-width:100%;padding:10px 0;color:#526b4b;font-family:var(--sans);font-size:14px;font-weight:500;line-height:1.5;text-decoration:underline;text-decoration-color:#a4b398;text-decoration-thickness:1px;text-underline-offset:6px;transition:color .2s ease,text-decoration-color .2s ease}
 .ifs-content .concept-explore-link:hover{color:var(--ink);text-decoration-color:currentColor}

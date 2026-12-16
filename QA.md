@@ -206,6 +206,12 @@ The IFS overview's copy-first layout also passes 24 initial/selected states acro
 - Chromium checks passed across 66 page loads and 246 hotspot/stage selections at 320 × 568, 390 × 844 and 1440 × 900. All selected panels display one localized example label and include context in their announcements. Forty-eight checks cover chapter-link visibility, keyboard focus and destination files. Artwork remains stable between selections, with no horizontal overflow or JavaScript errors.
 - All 22 chapter pages retain visible examples without JavaScript. Ten focused phone checks passed after the final independent-response wording refinements. Desktop and phone screenshots were reviewed, and `git diff --check` passes. A site-wide scan of 89 text files found no literal or encoded em dashes. No deployment was performed.
 
+### Simpler response hierarchy follow-up
+
+- Reordered all 82 fictional responses across the 22 English and Russian chapter pages: heading, sentence-case example label, then copy. Headings use a slightly bolder weight at their existing sizes. Removed the vertical heading rule, uppercase label styling, quote accents and Eight Cs separator; scenario and explanation paragraphs share body typography. The Overview uses the same heading treatment.
+- Static checks confirm that every response retains its original text, links and accessible labels, and introductory panels are unchanged. Chromium checks passed for 66 page loads, 246 selections, 48 link checks and all 22 pages without JavaScript at 320, 390 and 1440 pixels. Computed styles confirm the reading order, heading weight, absent rule and consistent paragraph typography. Twelve additional Overview selections passed on desktop and mobile in both languages.
+- Desktop and phone screenshots were reviewed. No horizontal overflow or JavaScript errors were observed. The site-wide scan still finds no literal or encoded em dashes, and `git diff --check` passes. No deployment was performed.
+
 ## Limits and launch checks
 
 Automated accessibility checks do not establish complete WCAG conformance. Manual screen-reader and broader browser/device review remain necessary. Screenshots and interaction checks used Linux Chromium and Windows Chrome; Safari and Firefox were not separately certified.
