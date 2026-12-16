@@ -76,6 +76,7 @@ html:not(.js) .chapter-realistic .specimen-image{opacity:1;filter:none;translate
 .chapter-experience[data-choice-count="4"] .choice-list{grid-template-columns:repeat(2,minmax(0,1fr))}
 .chapter-experience[data-concept=eight-cs] .choice-list{grid-template-columns:minmax(0,.85fr) minmax(0,1fr) minmax(0,1.1fr) minmax(0,1.35fr);gap:5px}
 .chapter-experience[data-concept=eight-cs] .choice-button{font-size:11px;padding-inline:2px;white-space:nowrap}
+html[lang=ru] .chapter-experience[data-concept=eight-cs] .choice-list{grid-template-columns:repeat(3,minmax(0,1fr))}
 .ifs-chapter .concept-background{padding-block:32px}
 .ifs-chapter .concept-background>h2{font-size:29px;margin-bottom:22px}
 .ifs-chapter .concept-background>.prose{display:block}
