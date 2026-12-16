@@ -62,6 +62,46 @@
         center.replaceWith(plus);
       }
     });
+    const hitTargets = Array.from(group.querySelectorAll('.concept-hit-target')).map(function (target) {
+      const control = target.closest('[data-choice]');
+      const marker = control.querySelector('.concept-marker');
+      const svg = target.ownerSVGElement;
+      target.dataset.hotspotChoice = control.dataset.choice;
+      // Paint touch targets above all specimens so adjacent artwork cannot intercept taps.
+      svg.append(target);
+      target.addEventListener('click', function () {
+        group.classList.add('has-interacted');
+        select(control.dataset.choice);
+      });
+      target.addEventListener('pointerenter', function () { control.classList.add('is-hotspot-hover'); });
+      target.addEventListener('pointerleave', function () { control.classList.remove('is-hotspot-hover'); });
+      return { target: target, marker: marker, svg: svg };
+    });
+    if (hitTargets.length) {
+      function sizeHitTargets() {
+        hitTargets.forEach(function (hit) {
+          const matrix = hit.svg.getScreenCTM();
+          const markerMatrix = hit.marker.getScreenCTM();
+          if (!matrix || !markerMatrix) return;
+          const scale = Math.hypot(matrix.a, matrix.b);
+          if (!scale) return;
+          const point = hit.svg.createSVGPoint();
+          point.x = hit.marker.cx.baseVal.value;
+          point.y = hit.marker.cy.baseVal.value;
+          const center = point.matrixTransform(markerMatrix).matrixTransform(matrix.inverse());
+          hit.target.setAttribute('cx', String(center.x));
+          hit.target.setAttribute('cy', String(center.y));
+          hit.target.setAttribute('r', String(22 / scale));
+        });
+      }
+      sizeHitTargets();
+      if ('ResizeObserver' in window) {
+        const observer = new ResizeObserver(sizeHitTargets);
+        new Set(hitTargets.map(function (hit) { return hit.svg; })).forEach(function (svg) { observer.observe(svg); });
+      } else {
+        window.addEventListener('resize', sizeHitTargets);
+      }
+    }
     function select(value) {
       buttons.forEach(function (button) { button.setAttribute('aria-pressed', String(button.dataset.choice === value)); });
       group.querySelectorAll('[data-botanical-focus]').forEach(function (form) {

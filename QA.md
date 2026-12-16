@@ -176,6 +176,16 @@ The IFS overview's copy-first layout also passes 24 initial/selected states acro
 - Local Chromium checks pass at 320 × 568, 390 × 844 and 1440 × 900: 72 page loads, 534 control activations including 66 keyboard checks, and 24 blending-stage checks. No JavaScript errors, failed asset requests, horizontal overflow, overflowing button text or out-of-bounds artwork labels were detected. Twelve focused final checks cover the revised overview descriptions, picture assignments and final Russian definition copy. Desktop and phone screenshots were visually reviewed.
 - `git diff --check` passes. These checks were local; no deployment was performed.
 
+## IFS exploration links and quieter emphasis, December 16, 2026
+
+- Removed the duplicate choice-button rows from all 22 selectable IFS pages in English and Russian, on both desktop and mobile. Blending retains its previous/next stage navigation. Hotspots remain the selection controls.
+- Added 18 destination-specific links across both languages. Each appears only in the selected explanation when a distinct, relevant chapter exists; the introduction and examples without a deeper destination have no link. Links preserve the current language and work as native links without JavaScript.
+- The links use 14-pixel sage text and a fine underline, with no filled background or repeating animation. A single gentle appearance effect respects reduced motion. Response headings and key overview summaries gain a slim sage rule and green tone; their font sizes remain unchanged.
+- Added responsive 44-pixel SVG touch targets above the artwork. Testing caught adjacent petals intercepting taps; placing the targets above the specimen shapes corrected this. The overview's existing 48-pixel native phone controls also receive taps across their visible markers. English and Russian scripts share identical target handling, with Enter/Space support preserved on the named controls.
+- Static checks pass for all 24 IFS pages, 18 valid language-preserving destinations and 80 named SVG hotspots. No duplicate choice rows or references to the removed text controls remain in the IFS artwork's accessible descriptions.
+- Chromium checks pass at 320 × 568, 390 × 844 and 1440 × 900: 72 page loads, 240 hotspot selections, 1,200 center/edge hit checks, 66 keyboard checks, 54 real chapter navigations with Back, and 18 Blending stage changes. Hidden links cannot take focus; no links appear before selection. No JavaScript errors, failed requests or horizontal overflow were observed. All 24 pages retain readable explanations and relevant links with JavaScript disabled.
+- Fourteen final checks verify the restrained link styling, unchanged desktop/mobile heading sizes, reduced-motion behavior, selection across breakpoint changes and 44-pixel targets after resizing. Desktop and phone screenshots were visually inspected. JavaScript syntax and `git diff --check` pass. These are local checks; no deployment was performed.
+
 ## Limits and launch checks
 
 Automated accessibility checks do not establish complete WCAG conformance. Manual screen-reader and broader browser/device review remain necessary. Screenshots and interaction checks used Linux Chromium and Windows Chrome; Safari and Firefox were not separately certified.

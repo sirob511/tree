@@ -1,0 +1,19 @@
+.interactive-overview .overview-reader .response-panel .overview-meaning,.ifs-chapter .chapter-reader .response-panel h2{border-inline-start:2px solid #a8b99c;padding-inline-start:14px;color:#435f46}
+.ifs-content .concept-explore{margin-top:18px}
+.ifs-content .concept-explore-link{display:inline-flex;align-items:center;min-height:44px;max-width:100%;padding:10px 0;color:#526b4b;font-family:var(--sans);font-size:14px;font-weight:500;line-height:1.5;text-decoration:underline;text-decoration-color:#a4b398;text-decoration-thickness:1px;text-underline-offset:6px;transition:color .2s ease,text-decoration-color .2s ease}
+.ifs-content .concept-explore-link:hover{color:var(--ink);text-decoration-color:currentColor}
+.ifs-content .concept-explore-link:focus-visible{outline:2px solid #79575c;outline-offset:4px;border-radius:2px;color:var(--ink);text-decoration-color:currentColor}
+.ifs-content .concept-hit-target{fill:transparent;stroke:none;pointer-events:all;cursor:pointer}
+.ifs-content svg [data-choice].is-hotspot-hover .concept-marker{stroke:#79575c;stroke-width:2.5}
+.ifs-content .chapter-realistic [data-choice].is-hotspot-hover:not([aria-pressed=true]) .specimen-image{opacity:.3;filter:saturate(.4)}
+.overview-mobile-art .overview-hotspot{pointer-events:auto}
+@keyframes concept-explore-appear{from{opacity:.5;text-decoration-color:transparent}to{opacity:1;text-decoration-color:#a4b398}}
+@media(prefers-reduced-motion:no-preference){
+.js .ifs-content .has-interacted .response-panel:not([hidden]) .concept-explore-link{animation:concept-explore-appear 1.2s ease-out both}
+}
+@media(prefers-reduced-motion:reduce){
+.ifs-content .concept-explore-link{transition:none}
+}
+@media(max-width:600px){
+.ifs-content .concept-explore{margin-top:12px}
+}

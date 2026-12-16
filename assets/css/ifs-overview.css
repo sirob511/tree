@@ -84,7 +84,7 @@ html:not(.js) .overview-reader .response-panel{min-height:0}
 .js .interactive-overview .overview-reader{display:grid;grid-template-rows:0fr;width:100%;transition:grid-template-rows .4s cubic-bezier(.22,.61,.36,1)}
 .js .interactive-overview .interaction.has-interacted .overview-reader{grid-template-rows:1fr}
 .js .interactive-overview .overview-responses{display:grid;min-height:0;overflow:hidden}
-.js .interactive-overview .overview-responses [data-panel=intro],.js .interactive-overview .overview-reader .choice-list{display:none!important}
+.js .interactive-overview .overview-responses [data-panel=intro]{display:none!important}
 .js .interactive-overview .overview-responses .response-panel:not([data-panel=intro]){display:block!important;grid-area:1/1;min-height:0;padding:16px 0 0}
 .js .interactive-overview .overview-responses .response-panel[hidden]{visibility:hidden;pointer-events:none}
 .interactive-overview .overview-reader .response-panel{min-height:0}
@@ -95,7 +95,6 @@ html:not(.js) .overview-reader .response-panel{min-height:0}
 .interactive-overview .ifs-foundation{padding-top:26px}
 html:not(.js) .overview-mobile-art .overview-specimen>img{opacity:1;filter:none;translate:none}
 html:not(.js) .overview-mobile-art .overview-hotspot-disc{display:none}
-html:not(.js) .interactive-overview .overview-reader .choice-list{display:none}
 }
 @media(max-width:600px) and (max-height:740px){
 .interactive-overview .ifs-content .page-intro{padding:10px 0 6px}
