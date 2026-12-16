@@ -10,8 +10,19 @@
 .profile-heading [data-profile-field=title]{font-size:14px;margin-top:8px}
 .profile-heading [data-profile-field=credentials]{font-size:12px;color:var(--muted);margin-top:3px}
 .profile-biography{font-size:14px;line-height:1.8;margin-top:16px;max-width:540px}
+.profile-credential-note{font-size:13px;line-height:1.8;max-width:540px;margin-top:12px}
 .profile-link{font-size:12px;margin-top:11px;min-height:44px;display:inline-flex;align-items:center}
-.profile-context{grid-column:1/-1;max-width:780px;font-size:11px;line-height:1.75;color:var(--muted)}
+.profile-details{max-width:850px;margin:10px auto 30px}
+.profile-detail-section{display:grid;grid-template-columns:190px minmax(0,1fr);gap:20px 47px;padding-block:28px;border-top:1px solid var(--line)}
+.profile-detail-section h2{font-size:24px;line-height:1.3;letter-spacing:-.3px;color:#526b4b}
+.profile-detail-copy{font-size:14px;line-height:1.85}
+.profile-detail-copy p+p{margin-top:14px}
+.profile-details ul{list-style:none;padding:0;margin:0}
+.profile-facts li+li{margin-top:20px}
+.profile-facts strong{display:block;font-size:14px;font-weight:500;line-height:1.6}
+.profile-facts span{display:block;margin-top:3px;font-size:13px;line-height:1.75;color:var(--muted)}
+.profile-focus-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 28px}
+.profile-focus-list li{padding-inline-start:12px;border-inline-start:1px solid #a8b99c;font-size:13px;line-height:1.65}
 .about-context{max-width:850px;margin-inline:auto;padding:10px 0 32px}
 .about-context>p{font-size:13px;line-height:1.8;max-width:700px}
 .about-context .related-links{margin:12px 0 0;gap:12px 24px}
@@ -39,6 +50,7 @@
 @media(max-width:850px){
 .practitioner-profile{column-gap:28px;grid-template-columns:165px minmax(0,1fr)}
 .practitioner-profile>.practitioner-portrait{width:165px;height:220px}
+.profile-detail-section{grid-template-columns:1fr;gap:16px}
 .practitioner-teaser.about-strip{gap:22px}
 }
 @media(max-width:600px){
@@ -55,7 +67,12 @@
 .profile-heading [data-profile-field=credentials]{font-size:11px;line-height:1.6;margin-top:4px}
 .profile-biography{grid-column:1/-1;font-size:13px;line-height:1.75;margin-top:0}
 .profile-link{grid-column:1/-1;justify-self:start;font-size:12px;margin-top:-6px}
-.profile-context{font-size:10px;line-height:1.7}
+.profile-credential-note{grid-column:1/-1;font-size:13px;margin-top:0}
+.profile-details{margin:4px auto 24px}
+.profile-detail-section{padding-block:24px}
+.profile-detail-section h2{font-size:23px}
+.profile-detail-copy{font-size:13px;line-height:1.8}
+.profile-focus-list{grid-template-columns:1fr;gap:10px}
 .about-context{padding-block:0 20px}
 .about-context>p{font-size:12px}
 .practitioner-teaser.about-strip{grid-template-columns:98px minmax(0,1fr);column-gap:21px;row-gap:0;padding-block:25px;margin-bottom:12px}

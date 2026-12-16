@@ -191,10 +191,18 @@ The IFS overview's copy-first layout also passes 24 initial/selected states acro
 - All three Self response panels now link to the Eight Cs in English and Russian, bringing the total to 22 contextual links. The introduction still has no link before selection.
 - Focused Chromium checks pass for all 12 subsection selections and navigations across both languages at 390 × 844 and 1440 × 900. Each selection shows exactly one correctly localized link to its language's Eight Cs page.
 
+## Practitioner profile and contact refinements, December 16, 2026
+
+- Expanded the English and Russian About profiles with people and concerns, approaches, education and professional organizations, using the user-supplied background and provider biography. MA, MS, NCC and LPC appear in a compact suffix on Home, About and Contact; the About introduction explains the credentials in plain language.
+- Membership is not presented as certification, and institutions without a specified qualification receive no invented degree or role. Executive counseling is labeled as work with leaders and executives, as clarified by the user. Profile configuration and static fallback content match in both languages.
+- The requested About notices and Contact paragraphs are removed in both languages. Contact's heading and body share a left edge; its immediate-support text is unchanged. Sixteen Contact checks passed across four widths with and without JavaScript.
+- Forty-eight profile checks passed across the six English/Russian Home, About and Contact pages at 320, 390, 768 and 1440 pixels, with and without JavaScript. Eight further About checks passed at the 600/601 and 850/851 pixel breakpoints. No horizontal overflow, clipped profile text or JavaScript errors were observed. Name suffixes remain smaller than names, and both Contact fallbacks remain usable.
+- Desktop and phone screenshots were reviewed. Profile-script syntax, page structured-data parsing and `git diff --check` pass. These are local checks; no deployment was performed.
+
 ## Limits and launch checks
 
 Automated accessibility checks do not establish complete WCAG conformance. Manual screen-reader and broader browser/device review remain necessary. Screenshots and interaction checks used Linux Chromium and Windows Chrome; Safari and Firefox were not separately certified.
 
 Static HTTP routes and configured redirects were exercised locally. Vercel production routing, domain ownership, deployment settings and real hosting logs still require verification on an actual preview. No deployment was performed and no hosted Lighthouse score is claimed.
 
-Clinical review is pending. Olga Rozenbaum’s published provider profile is cited for her professional title, training and education. Independent license verification, permission, site affiliation, authorship and endorsement have not been established. The `verified` configuration flag records a public-source check only. See `README.md` for configuration and launch requirements.
+Clinical review is pending. Olga Rozenbaum’s profile combines her published provider biography and user-supplied professional background. Independent credential verification, permission, site affiliation, authorship and endorsement have not been established. The existing `verified` configuration flag enables the real profile; it does not establish independent verification of the user-supplied additions. See `README.md` for content provenance, configuration and launch requirements.
