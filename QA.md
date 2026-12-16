@@ -186,6 +186,11 @@ The IFS overview's copy-first layout also passes 24 initial/selected states acro
 - Chromium checks pass at 320 × 568, 390 × 844 and 1440 × 900: 72 page loads, 240 hotspot selections, 1,200 center/edge hit checks, 66 keyboard checks, 54 real chapter navigations with Back, and 18 Blending stage changes. Hidden links cannot take focus; no links appear before selection. No JavaScript errors, failed requests or horizontal overflow were observed. All 24 pages retain readable explanations and relevant links with JavaScript disabled.
 - Fourteen final checks verify the restrained link styling, unchanged desktop/mobile heading sizes, reduced-motion behavior, selection across breakpoint changes and 44-pixel targets after resizing. Desktop and phone screenshots were visually inspected. JavaScript syntax and `git diff --check` pass. These are local checks; no deployment was performed.
 
+### Self link follow-up
+
+- All three Self response panels now link to the Eight Cs in English and Russian, bringing the total to 22 contextual links. The introduction still has no link before selection.
+- Focused Chromium checks pass for all 12 subsection selections and navigations across both languages at 390 × 844 and 1440 × 900. Each selection shows exactly one correctly localized link to its language's Eight Cs page.
+
 ## Limits and launch checks
 
 Automated accessibility checks do not establish complete WCAG conformance. Manual screen-reader and broader browser/device review remain necessary. Screenshots and interaction checks used Linux Chromium and Windows Chrome; Safari and Firefox were not separately certified.
