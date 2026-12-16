@@ -39,7 +39,7 @@ Russian pages have their own canonical URLs, titles, descriptions, social metada
 
 ## Explore
 
-- `index.html`: an IFS-first introduction with a prominent Explore IFS link and an optional photographic preview of Self, parts and connection. A broad rose, leaf and petal composition replaces the tall tree. The other explorations follow below as secondary routes.
+- `index.html`: an IFS-first introduction with a prominent Explore IFS link and an optional photographic preview of Self, parts and relationships. A broad rose, leaf and petal composition replaces the tall tree. The other explorations follow below as secondary routes.
 - `inner-garden/index.html`: interactive botanical IFS guide and an original creative adaptation of parts mapping. Try a fictional example or add up to eight plants. Name, recolor, drag, reposition with arrows or sliders, remove, reset and export a self-contained SVG image. The garden does not interpret positions or claim clinical validation.
 - `emotions/index.html`: six botanical families and 24 nuanced feelings, with search, alphabetical controls, fictional examples and possible sensations.
 - `nervous-system/index.html`: five fictional circumstances with a changing illustration and explanations. Established physiology and Polyvagal Theory are distinguished.
@@ -55,7 +55,7 @@ The homepage's centered photographic hero uses `assets/css/home.css`. Each speci
 
 The desktop hero adapts to viewport height, giving the botanical artwork most of the first screen while keeping Keep exploring visible below it. The Explore IFS link uses a softly raised sage capsule, serif lettering and a gently breathing arrow ring. Hover and keyboard focus add subtle feedback; reduced-motion preferences disable its movement.
 
-On phones, Parts and Connection sit lower in a squarer composition, while the rose is reduced without shrinking its hotspot. First-screen spacing leaves Keep exploring visible as a scroll cue and starts the exploration cards below the fold. Short viewports use a compact composition so explanations and touch controls remain usable.
+On phones, Parts and Relationships sit lower in a squarer composition, while the rose is reduced without shrinking its hotspot. First-screen spacing leaves Keep exploring visible as a scroll cue and starts the exploration cards below the fold. Short viewports use a compact composition so explanations and touch controls remain usable.
 
 At phone widths up to 600 pixels, the IFS overview uses native image buttons with fixed 48-pixel markers and attached labels. Artwork adapts to the available viewport height. No instructional panel or duplicate choice row appears initially. The selected explanation opens directly below the artwork and holds its height between choices. Desktop retains its original SVG composition and side-by-side reader. Both presentations share the same choice controller and explanations, including when resizing between layouts. Supporting reading stays open below the experience.
 

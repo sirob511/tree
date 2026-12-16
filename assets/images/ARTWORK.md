@@ -100,7 +100,7 @@ Use case: photorealistic-natural. Asset type: transparent botanical specimen for
 
 ## Homepage IFS preview
 
-The homepage reuses the existing photographic rose, leaf and petal assets in a broad editorial composition, rather than the former tall vector tree. The rose previews Self, paired leaves preview parts and a loose petal previews connection. These are original visual metaphors, not a diagnostic or anatomical diagram. No new image generation was needed for this layout.
+The homepage reuses the existing photographic rose, leaf and petal assets in a broad editorial composition, rather than the former tall vector tree. The rose previews Self, paired leaves preview parts and a loose petal previews relationships. These are original visual metaphors, not a diagnostic or anatomical diagram. No new image generation was needed for this layout.
 
 All specimens begin pale and unselected. Whole-form color, gentle discovery rings, keyboard controls and readable no-JavaScript explanations follow the IFS guide's interaction style. The composition is centered beneath a compact heading. Filled plus markers and attached labels provide the visual invitation without instructional copy or a separate controls row. Large explanations expand beneath the artwork after selection. The Explore IFS link remains visible without requiring a selection first.
 
