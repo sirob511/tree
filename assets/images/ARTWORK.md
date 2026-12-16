@@ -1,5 +1,24 @@
 # Botanical artwork
 
+## Social sharing preview
+
+- Asset: `social-preview.png`, 1200 × 630 pixels, opaque sRGB PNG, used by every page's Open Graph and Twitter Card metadata.
+- Created with the built-in image generation tool, then resized and encoded for sharing. The finished card combines a photographic blush rose and sage leaves with the site's cream background, serif headline and forest-green lettering.
+- The headline is “Meet your inner world.”, with “A visual guide to IFS” and the canonical domain. It is promotional botanical artwork, not a clinical illustration.
+- The older `social.png` and editable `social.svg` remain archived; current page metadata references the new image.
+
+### Social preview generation prompt
+
+Use case: ads-marketing.
+Asset type: a finished website social sharing / Open Graph preview card for Rose Tree Psychology, landscape 1200 by 630 pixels, ratio 1.9048:1.
+Primary request: create a refined botanical editorial card matching a calm educational website about Internal Family Systems (IFS).
+Scene/backdrop: solid warm ivory cream #FAF8F3, very clean, no visible texture or gradient.
+Composition: spacious typography on the left, one large realistic antique blush pink garden rose with a short graceful stem and two matte sage green leaves on the right, fully inside the frame, natural photographic depth, subtle soft daylight. Rose occupies the right 40 percent. Keep all text at least 70 pixels away from the outer edges and entirely separate from the flower.
+Typography: elegant high-contrast Cormorant Garamond-style serif for the brand and main headline, quiet DM Sans-style sans-serif for small text, deep forest-sage #34483D. No button, no UI, no borders.
+Text (verbatim, no additional words): small brand at upper left "Rose Tree" with "PSYCHOLOGY" in tiny widely spaced capitals underneath; large main headline on two lines "Meet your" then "inner world." with the second line in elegant italic; a readable supporting line underneath "A visual guide to IFS"; small footer at lower left "rosetreepsychology.com".
+Mood: thoughtful, warm, sophisticated and welcoming. Botanical realism consistent with premium macro flower photography. Muted antique blush and sage, generous negative space.
+Constraints: exact text, strong contrast and clear legibility when viewed as a small link preview. One rose flower only, no people, no clinical symbols, no extra words, no watermark, no mockup frame. Finished flat image, opaque cream background.
+
 Interactive illustrations use editable SVG artwork with accessible controls. The IFS overview and all eleven chapters use photographic botanical cutouts within their interactive SVGs; the homepage and phone-sized IFS overview place their cutouts in native image buttons. The Atlas retains its original six-petal geometry. Page backgrounds remain a solid calming cream color, with no background images.
 
 

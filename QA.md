@@ -111,6 +111,16 @@ The IFS overview's copy-first layout also passes 24 initial/selected states acro
 - Fourteen local HTTP accessibility audits report no axe violations, JavaScript errors or failed asset requests. Keyboard focus containment, Escape, backdrop dismissal, focus restoration, current-chapter visibility and sticky-strip access pass. Automated Chromium checks do not replace testing on a physical iPhone; the available WebKit runner could not start because required host libraries are missing.
 - Ninety focused navigation checks pass, including Back/Forward, reloading an open sheet, preserving the outgoing sheet during chapter navigation, Back-to-top, modified clicks and focus restoration across the desktop breakpoint. File URLs, no-JavaScript and reduced-motion cases pass. JavaScript syntax and whitespace checks pass, all 1,100 local references resolve and no em dashes occur in project text.
 
+## Social previews, SEO and answer-engine metadata
+
+- All 22 pages pass static checks for unique titles and descriptions, exactly one canonical URL, matching Open Graph/Twitter metadata, image dimensions and alt text, and indexing/snippet directives.
+- Every JSON-LD graph parses. WebSite, WebPage, ImageObject, Article and breadcrumb references agree with canonical URLs. All 22 canonical URLs match the sitemap, and robots rules allow the pages and sharing image. All 1,100 local asset/link/fragment references resolve.
+- The IFS overview's eight structured questions and complete answers match visible HTML exactly; their new heading anchors resolve. No professional authorship, review, dates or service claims were added. HTML bodies outside the homepage and overview remain byte-for-byte unchanged.
+- Local HTTP Chromium checks load all 22 pages with JavaScript disabled and read their social tags and JSON-LD from the document head. The homepage definition and all eight IFS answers remain visible without JavaScript.
+- The new `assets/images/social-preview.png` returns HTTP 200 as `image/png` locally and measures exactly 1200 × 630 pixels (862,425 bytes). The finished image was visually inspected for legibility, spelling and composition.
+- Desktop (1440 pixels) and mobile (390 pixels) browser checks cover the homepage and IFS overview. No horizontal overflow, JavaScript errors, HTTP errors or failed requests occur. The homepage rose interaction still works. Four axe-core WCAG A/AA checks report zero violations; screenshots of the revised supporting introduction were inspected.
+- `git diff --check` passes. These are local checks, not certification of a live Vercel deployment, third-party sharing previews, search indexing, rich results or answer-engine citations.
+
 ## Limits and launch checks
 
 Automated accessibility checks do not establish complete WCAG conformance. Manual screen-reader and broader browser/device review remain necessary. Screenshots and interaction checks used Linux Chromium and Windows Chrome; Safari and Firefox were not separately certified.
