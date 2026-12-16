@@ -199,6 +199,13 @@ The IFS overview's copy-first layout also passes 24 initial/selected states acro
 - Forty-eight profile checks passed across the six English/Russian Home, About and Contact pages at 320, 390, 768 and 1440 pixels, with and without JavaScript. Eight further About checks passed at the 600/601 and 850/851 pixel breakpoints. No horizontal overflow, clipped profile text or JavaScript errors were observed. Name suffixes remain smaller than names, and both Contact fallbacks remain usable.
 - Desktop and phone screenshots were reviewed. Profile-script syntax, page structured-data parsing and `git diff --check` pass. These are local checks; no deployment was performed.
 
+## IFS example context, December 16, 2026
+
+- All eleven chapters in both languages keep fictional context with the selected copy. Seven shared situations now repeat in each applicable response instead of sitting under the page title. Managers and Burdens pair individual situations or beliefs with their explanations; Eight Cs definitions and examples are separated; Blending repeats the unanswered-message context at every step.
+- Self and Parts separate character quotes from explanatory prose. Later responses also name relevant actions or concerns so they make sense when selected first. Headings, hotspots, chapter links and introductory definitions are preserved. Context uses a quiet label and smaller text, without increasing heading sizes.
+- Chromium checks passed across 66 page loads and 246 hotspot/stage selections at 320 × 568, 390 × 844 and 1440 × 900. All selected panels display one localized example label and include context in their announcements. Forty-eight checks cover chapter-link visibility, keyboard focus and destination files. Artwork remains stable between selections, with no horizontal overflow or JavaScript errors.
+- All 22 chapter pages retain visible examples without JavaScript. Ten focused phone checks passed after the final independent-response wording refinements. Desktop and phone screenshots were reviewed, and `git diff --check` passes. A site-wide scan of 89 text files found no literal or encoded em dashes. No deployment was performed.
+
 ## Limits and launch checks
 
 Automated accessibility checks do not establish complete WCAG conformance. Manual screen-reader and broader browser/device review remain necessary. Screenshots and interaction checks used Linux Chromium and Windows Chrome; Safari and Firefox were not separately certified.

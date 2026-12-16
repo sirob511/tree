@@ -63,6 +63,8 @@ At phone widths up to 600 pixels, the IFS overview uses native image buttons wit
 
 Links are authored inside their corresponding response panels, so selection, native navigation, language preservation and readable no-JavaScript content share the existing markup. The overview links to Self, Protectors and Exiles; all three Self examples link to the Eight Cs; manager and firefighter examples in Protectors and Polarization link to their respective chapters; the Protectors hotspot in Exiles links to Protectors. The remaining examples have no extra navigation link. Blending keeps its previous/next stage controls.
 
+Fictional situations live with the selected explanation rather than under the page title. Shared scenarios repeat inside every applicable response, while Managers and Burdens keep each individual situation or belief with its interpretation. The Eight Cs separate each definition from its own labeled example, and every Blending step includes the unanswered-message context. Self and Parts distinguish character quotes from explanatory paragraphs. A small localized example label and quieter context text establish the reading order without enlarging the headings. These blocks are authored in the initial HTML, so they remain readable without JavaScript and are included in selection announcements.
+
 Named SVG hotspots retain Enter/Space support. Transparent 44-pixel touch targets sit above the artwork to prevent neighboring botanical shapes from intercepting taps, and resize with the SVG. Phone chapter artwork has enough height to separate these targets. The overview retains its native 48-pixel phone controls. Both language copies of `main.js` implement the same target sizing and selection behavior.
 
 
