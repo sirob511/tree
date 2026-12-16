@@ -133,6 +133,30 @@ The IFS overview's copy-first layout also passes 24 initial/selected states acro
 - There were no JavaScript exceptions or HTTP errors in the HTTP sweep. Four lazy homepage image requests were cancelled when navigating away during rapid language-switch checks; these were `net::ERR_ABORTED`, not missing resources. All referenced image files resolve. Local Cyrillic fonts are embedded for offline use, and the shared social preview image is unchanged.
 - Localized JavaScript syntax and `git diff --check` pass. These checks do not certify a professional translation, physical-device behavior, live hosting, indexing or third-party social previews. No deployment was performed.
 
+## Temporarily hidden explorations
+
+- Inner Garden, Emotions and Nervous System remain on disk for later restoration. Across all 35 pages, 146 links to these sections now have explicit temporary-visibility markers and the native `hidden` attribute. Both homepage card sections and the three Explore directory rows are hidden as complete containers. The remaining directory entries lead to IFS and everyday-life stories.
+- The three preserved pages use `noindex, follow` and their URLs are omitted from the sitemap. All 32 active sitemap URLs and 78 language-alternate annotations remain valid. English homepage, shared site and Explore metadata describe the available content. All JSON-LD still parses.
+- Twenty-four browser checks cover six representative English/Russian pages at 390 and 1440 pixels, with and without JavaScript. No temporarily hidden links or cards are visible, no horizontal overflow occurs, and primary navigation contains the three available links. Mobile menu open/Escape behavior and the homepage language controls remain intact. There are no JavaScript exceptions.
+- Desktop and mobile screenshots were inspected. All existing assets, including images, stylesheets and interaction scripts, remain byte-identical to `b094862`. Whitespace checks pass. Restoration steps and the pre-hide commit are recorded in `README.md`.
+
+## Russian across the visible site
+
+- Added Russian About, Contact, All Explorations, Everyday Life, Further Reading and Privacy pages. All nineteen visible routes now have an English/Russian pair. The three paused sections remain hidden and excluded from the sitemap.
+- Russian navigation uses ordinary relative links throughout: header, wordmark, footer, breadcrumbs, directory and related links. Only the explicit EN toggle leaves Russian for an English page. External reference publications retain their original titles where useful. No language JavaScript, storage, session memory, browser detection or automatic language redirects were added.
+- Compared every English document with a snapshot taken after the sections were hidden. All 22 are byte-identical after removing only the toggle and stylesheet reference added to the six newly paired pages. English privacy text is unchanged. All 55 pre-existing assets, including artwork, fonts, CSS and interaction scripts, match the snapshot hashes.
+- Twenty-four browser geometry comparisons verify that the six newly paired English pages retain the positions and dimensions of their header, navigation, main content, headings, footer and applicable profile/reading sections at 320, 390, 900 and 1440 pixels. Forty Russian layout checks cover those pages and the eight story selections, with no horizontal overflow, overlapping language controls, clipped button labels or exposed paused sections. Final Russian heading refinements were also visually checked.
+- Seventy-six language-toggle round trips cover all nineteen pairs through local HTTP and file URLs, with JavaScript both enabled and disabled. Twenty-eight multi-page journeys stay in Russian through navigation and reloads. The no-JavaScript sweep includes 38 round trips. No cookies or local/session storage entries are created.
+- All 48 story perspective selections pass across mobile and desktop, using the existing interaction scripts and translated HTML. Twelve axe-core audits of the new Russian pages report zero WCAG A/AA violations. No JavaScript exceptions or HTTP errors occurred in the browser sweep.
+- Static checks pass for all 41 unique page titles and descriptions, localized social metadata and JSON-LD, 38 active canonical sitemap entries and nineteen reciprocal language pairs. All 588 Russian local links and fragments resolve. The three paused pages retain `noindex`. Six Russian clean-URL redirects were added; they keep the same language.
+
+## Russian social sharing preview
+
+- All nineteen Russian pages reference the separate `assets/images/social-preview-ru.png` in their initial Open Graph, Twitter and JSON-LD metadata. Russian alt text and captions match the card's copy; the ImageObject has a distinct `/ru/#social-preview` ID and `inLanguage: ru`.
+- The generated Russian card was visually inspected for Cyrillic spelling, readable typography and botanical composition. Its actual 1731 × 909 dimensions match every Russian image metadata entry. The English image remains 1200 × 630.
+- All 22 English HTML files and 54 pre-existing runtime assets are byte-identical to the snapshot taken before this task. All nineteen Russian documents differ only in social-preview metadata; their bodies are unchanged.
+- Eighty-two local HTTP checks cover all 41 canonical and explicit `index.html` URLs, including configured redirects. Both social images return HTTP 200 as `image/png`, with bytes matching their local files. These checks read raw HTML without executing JavaScript. JSON-LD and whitespace checks pass. No deployment or live social-cache refresh was performed.
+
 ## Limits and launch checks
 
 Automated accessibility checks do not establish complete WCAG conformance. Manual screen-reader and broader browser/device review remain necessary. Screenshots and interaction checks used Linux Chromium and Windows Chrome; Safari and Firefox were not separately certified.

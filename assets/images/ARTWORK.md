@@ -2,7 +2,7 @@
 
 ## Social sharing preview
 
-- Asset: `social-preview.png`, 1200 × 630 pixels, opaque sRGB PNG, used by every page's Open Graph and Twitter Card metadata.
+- Asset: `social-preview.png`, 1200 × 630 pixels, opaque sRGB PNG, used by English pages' Open Graph and Twitter Card metadata.
 - Created with the built-in image generation tool, then resized and encoded for sharing. The finished card combines a photographic blush rose and sage leaves with the site's cream background, serif headline and forest-green lettering.
 - The headline is “Meet your inner world.”, with “A visual guide to IFS” and the canonical domain. It is promotional botanical artwork, not a clinical illustration.
 - The older `social.png` and editable `social.svg` remain archived; current page metadata references the new image.
@@ -18,6 +18,22 @@ Typography: elegant high-contrast Cormorant Garamond-style serif for the brand a
 Text (verbatim, no additional words): small brand at upper left "Rose Tree" with "PSYCHOLOGY" in tiny widely spaced capitals underneath; large main headline on two lines "Meet your" then "inner world." with the second line in elegant italic; a readable supporting line underneath "A visual guide to IFS"; small footer at lower left "rosetreepsychology.com".
 Mood: thoughtful, warm, sophisticated and welcoming. Botanical realism consistent with premium macro flower photography. Muted antique blush and sage, generous negative space.
 Constraints: exact text, strong contrast and clear legibility when viewed as a small link preview. One rose flower only, no people, no clinical symbols, no extra words, no watermark, no mockup frame. Finished flat image, opaque cream background.
+
+### Russian social preview
+
+- Asset: `social-preview-ru.png`, 1731 × 909 pixels, opaque RGB PNG, used only by the nineteen `/ru/` pages.
+- Created with the built-in image generation tool, using `social-preview.png` as the edit target. The generated output was copied into the project without resizing; metadata records its actual dimensions.
+- Russian copy: “Ваш внутренний мир.” and “Наглядное знакомство с IFS”. The brand and domain remain in their original form. The English preview asset is unchanged.
+- Russian Open Graph, Twitter and JSON-LD metadata reference this separate file. Its ImageObject ID is `https://rosetreepsychology.com/ru/#social-preview` and its language is `ru`.
+
+#### Russian localization prompt
+
+Use case: text-localization.
+Asset type: Russian Open Graph social sharing preview for Rose Tree Psychology.
+Input image 1 is the edit target: the existing English social preview.
+Primary request: create a Russian text-localized sibling of this card, preserving the botanical design, cream background, photographed pink rose, sage leaves, exact composition, brand, colors, typography style and visual quality.
+Text edits only: replace the large two-line headline "Meet your" / "inner world." with the Russian text "Ваш" / "внутренний мир." in the same elegant serif style, second line italic. Keep the headline fully inside the existing left text area; reduce its size modestly as needed for the longer Cyrillic second line without overlapping the rose. Replace "A visual guide to IFS" with "Наглядное знакомство с IFS" in the matching sans-serif style. Preserve the original "Rose Tree" and "PSYCHOLOGY" brand text and the footer "rosetreepsychology.com" exactly.
+Constraints: render all Cyrillic correctly and legibly. Change only these two text blocks. Keep the flower, leaves and positions unchanged. Keep generous margins and the premium calm appearance. No added elements, no border, no watermark. Finished flat opaque PNG, landscape 1200 by 630 pixels (same dimensions and aspect ratio as the input).
 
 Interactive illustrations use editable SVG artwork with accessible controls. The IFS overview and all eleven chapters use photographic botanical cutouts within their interactive SVGs; the homepage and phone-sized IFS overview place their cutouts in native image buttons. The Atlas retains its original six-petal geometry. Page backgrounds remain a solid calming cream color, with no background images.
 

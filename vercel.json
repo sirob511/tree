@@ -180,6 +180,36 @@
       "source": "/ru/ifs/self-leadership/index.html",
       "destination": "/ru/ifs/self-leadership/",
       "permanent": true
+    },
+    {
+      "source": "/ru/about/index.html",
+      "destination": "/ru/about/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/contact/index.html",
+      "destination": "/ru/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/everyday-life/index.html",
+      "destination": "/ru/everyday-life/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/explore/index.html",
+      "destination": "/ru/explore/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/privacy/index.html",
+      "destination": "/ru/privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/resources/index.html",
+      "destination": "/ru/resources/",
+      "permanent": true
     }
   ],
   "headers": [
