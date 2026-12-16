@@ -157,6 +157,14 @@ The IFS overview's copy-first layout also passes 24 initial/selected states acro
 - All 22 English HTML files and 54 pre-existing runtime assets are byte-identical to the snapshot taken before this task. All nineteen Russian documents differ only in social-preview metadata; their bodies are unchanged.
 - Eighty-two local HTTP checks cover all 41 canonical and explicit `index.html` URLs, including configured redirects. Both social images return HTTP 200 as `image/png`, with bytes matching their local files. These checks read raw HTML without executing JavaScript. JSON-LD and whitespace checks pass. No deployment or live social-cache refresh was performed.
 
+## Relative sharing URLs and refreshed filenames
+
+- Investigated the reported portrait preview on `https://tree-ten-rho.vercel.app/ru/`. Vercel was serving commit `584f073`, but its declared Russian image URL on the future production domain returned HTTP 404 as HTML. The same original image path on Vercel returned HTTP 200 as PNG and matched the local image hash. The production domain was still serving a separate GoDaddy site.
+- At the owner's request, all 41 pages now use root-relative sharing page and image URLs. English pages reference `/assets/images/social-preview-en-v2.png`; Russian pages reference `/assets/images/social-preview-ru-v2.png`. The new filenames change the image URLs without altering either image. Original files remain available for cached links.
+- All 41 documents differ from the pre-fix snapshot only in the six intended metadata URL changes. Page bodies, canonical URLs, production entity IDs, sitemap, robots, scripts and styles are unchanged. All JSON-LD parses and image dimensions match the PNGs.
+- Eighty-two local HTTP page checks exercise 41 pages with each of the Vercel and future-production Host headers. Standard URL resolution keeps every sharing page/image URL on the supplied origin; four image requests return HTTP 200 as PNG with the expected bytes. These checks do not execute browser JavaScript or emulate a sharing service's parser. Independent metadata review and `git diff --check` pass.
+- No deployment or sharing-app cache refresh was performed for this fix. Relative Open Graph URLs are an explicit owner preference; some sharing services require absolute URLs. Renaming an image does not guarantee that a service immediately refreshes previously cached page metadata.
+
 ## Limits and launch checks
 
 Automated accessibility checks do not establish complete WCAG conformance. Manual screen-reader and broader browser/device review remain necessary. Screenshots and interaction checks used Linux Chromium and Windows Chrome; Safari and Firefox were not separately certified.

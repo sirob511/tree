@@ -2,7 +2,9 @@
 
 ## Social sharing preview
 
-- Asset: `social-preview.png`, 1200 × 630 pixels, opaque sRGB PNG, used by English pages' Open Graph and Twitter Card metadata.
+Current sharing files are `social-preview-en-v2.png` and `social-preview-ru-v2.png`, exact byte-for-byte copies of the respective generated originals below. The filenames were changed to give sharing services fresh image URLs; no artwork was regenerated or edited. Page metadata uses root-relative paths at the owner's request. Older files remain available for existing cached links.
+
+- Asset: `social-preview.png`, 1200 × 630 pixels, opaque sRGB PNG, original English card, retained for existing links.
 - Created with the built-in image generation tool, then resized and encoded for sharing. The finished card combines a photographic blush rose and sage leaves with the site's cream background, serif headline and forest-green lettering.
 - The headline is “Meet your inner world.”, with “A visual guide to IFS” and the canonical domain. It is promotional botanical artwork, not a clinical illustration.
 - The older `social.png` and editable `social.svg` remain archived; current page metadata references the new image.
@@ -21,7 +23,7 @@ Constraints: exact text, strong contrast and clear legibility when viewed as a s
 
 ### Russian social preview
 
-- Asset: `social-preview-ru.png`, 1731 × 909 pixels, opaque RGB PNG, used only by the nineteen `/ru/` pages.
+- Asset: `social-preview-ru.png`, 1731 × 909 pixels, opaque RGB PNG, original Russian card, retained for existing links.
 - Created with the built-in image generation tool, using `social-preview.png` as the edit target. The generated output was copied into the project without resizing; metadata records its actual dimensions.
 - Russian copy: “Ваш внутренний мир.” and “Наглядное знакомство с IFS”. The brand and domain remain in their original form. The English preview asset is unchanged.
 - Russian Open Graph, Twitter and JSON-LD metadata reference this separate file. Its ImageObject ID is `https://rosetreepsychology.com/ru/#social-preview` and its language is `ru`.
