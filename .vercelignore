@@ -2,6 +2,7 @@
 .agents
 .aws
 .codex
+.history
 *.pdf
 README.md
 QA.md
