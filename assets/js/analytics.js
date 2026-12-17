@@ -1,11 +1,9 @@
 (function () {
   'use strict';
 
-  // Keep direct-file use and local previews offline and out of visit counts.
-  const hostname = window.location.hostname;
+  // Count visits only on the public domain, excluding Vercel aliases and previews.
   if (!/^https?:$/.test(window.location.protocol) ||
-      hostname === 'localhost' || hostname.endsWith('.localhost') ||
-      /^127\./.test(hostname) || hostname === '[::1]') return;
+      window.location.hostname !== 'rosetreepsychology.com') return;
 
   window.va = window.va || function () {
     (window.vaq = window.vaq || []).push(arguments);

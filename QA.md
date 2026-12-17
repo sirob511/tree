@@ -1,5 +1,12 @@
 # Verification record
 
+## Production domain restriction, December 17, 2026
+
+- Analytics now initializes only on the exact hostname `rosetreepsychology.com` over HTTP(S). Domain assignments remain unchanged, so the Vercel address can serve the same code without collecting visits after this change is deployed.
+- Chromium verified one page-view POST on four representative English and Russian pages at the production hostname. All requests were intercepted locally using the previously fetched Vercel script; no test traffic reached the live site.
+- Ten excluded hostnames, including the project alias, generated deployment and branch URLs, preview subdomain, `www`, a lookalike hostname, localhost and IPv4/IPv6 loopback addresses, produced no analytics requests. Direct-file access also remained untracked. No JavaScript errors occurred.
+- Syntax and whitespace checks passed. Both privacy pages and README now describe the hostname restriction. The change is not yet deployed and does not remove previously recorded visits.
+
 ## Vercel Web Analytics, December 17, 2026
 
 - Confirmed Web Analytics is enabled on Vercel project `tree` and its live `/_vercel/insights/script.js` returns HTTP 200 JavaScript.
