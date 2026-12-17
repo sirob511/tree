@@ -6,7 +6,7 @@ A static, interactive botanical publication about Internal Family Systems, emoti
 
 Double-click `index.html`. No installation, build process, server or internet connection is required. All internal links explicitly reference `index.html`; assets and navigation use relative paths. External reading links naturally require internet access.
 
-The project uses plain HTML, CSS and classic JavaScript. There are no frameworks, runtime packages, APIs, forms, analytics, cookies, accounts or persistent browser storage.
+The project uses plain HTML, CSS and classic JavaScript. There are no frameworks, installed runtime packages, forms or accounts. Hosted pages use Vercel Web Analytics for page-view statistics; local files and localhost previews skip analytics. Personal garden content stays in page memory.
 
 ## Temporarily hidden sections
 
@@ -108,7 +108,15 @@ The configuration uses `demo: false` and `verified: true`. This existing rendere
 
 ## Privacy
 
-The personal garden exists only in page memory. Reloading or leaving discards it. Reset clears the current arrangement. SVG export is generated locally and includes the user’s labels, safely serialized as text. No reflection or arrangement is transmitted. The privacy page distinguishes this behavior from ordinary hosting request logs and external websites.
+The personal garden exists only in page memory. Reloading or leaving discards it. Reset clears the current arrangement. SVG export is generated locally and includes the user’s labels, safely serialized as text. No reflection or arrangement is transmitted. Both privacy pages distinguish this behavior from page-view analytics, ordinary hosting request logs and external websites.
+
+## Vercel Web Analytics
+
+All 41 HTML pages load `assets/js/analytics.js` using relative paths. On hosted HTTP(S) pages, it initializes Vercel's analytics queue and asynchronously loads the same-origin `/_vercel/insights/script.js`. Direct `file://` use and loopback previews are skipped. This follows Vercel's [plain HTML integration](https://vercel.com/docs/analytics/quickstart) without adding a package manager or build step. No analytics key or environment variable is required.
+
+Only automatic page views are configured. The site sends no custom interaction events, garden labels or reflection content and makes no visitor-identification calls. English and Russian visits retain their separate URL paths. New HTML pages should include the same deferred loader with a relative path to `assets/js/analytics.js`.
+
+Web Analytics is enabled on the Vercel project `tree`. Deploy these source changes to activate the integration, then verify that `/_vercel/insights/script.js` returns JavaScript and a normal browser visit sends a successful POST to `/_vercel/insights/view`. Check the project's Analytics dashboard after processing. Ad blockers and automated browsers may suppress collection, so local checks alone do not prove live ingestion.
 
 ## Static Vercel hosting
 

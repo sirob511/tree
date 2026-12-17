@@ -1,5 +1,16 @@
 # Verification record
 
+## Vercel Web Analytics, December 17, 2026
+
+- Confirmed Web Analytics is enabled on Vercel project `tree` and its live `/_vercel/insights/script.js` returns HTTP 200 JavaScript.
+- Added one deferred shared analytics loader to all 41 English and Russian HTML pages. Parsed every page to verify its relative script path and checked JavaScript syntax and whitespace.
+- Chromium loaded all 41 pages under an intercepted hosted origin using the actual script fetched from Vercel. Each page produced exactly one POST to `/_vercel/insights/view` with the correct page URL and no custom event. The collector was intercepted locally; these checks sent no test events to Vercel. Automated-browser detection was disabled only inside this intercepted test context.
+- Confirmed localhost, a `.localhost` subdomain, IPv4 and IPv6 loopback previews do not load analytics. The homepage also works directly through `file://` without an HTTP request. Hosted-page checks reported no JavaScript errors or unexpected asset requests.
+- Updated English and Russian privacy copy, metadata and structured data to describe page-view analytics while keeping garden content local.
+- These source changes have not been deployed. Live event ingestion and dashboard counts remain unverified; the Analytics count API returned `Web Analytics not found` despite the enabled project setting.
+
+## Earlier checks
+
 Tested December 15, 2026 using the existing local Chromium, Playwright and axe-core tooling. These are development tools outside this project, not website dependencies.
 
 ## Verified
